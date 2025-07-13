@@ -2450,9 +2450,9 @@
       "target_ids": "P078",
       "source_manual": "<P098>J'aime fort toutes ces Idées-là, dit la <IIM>Marquise</IIM>. J'aime ces Balons qui s'enflent & se desenflent à chaque moment, & ces Mondes qui se combattent toûjours, & sur tout j'aime à voir comment ce combat fait entre eux un commerce de lumiere, qui asseurément est le seul qu'ils puissent avoir.</P098>",
       "target_manual": "<P078>I am in love with these Fancies, said the <IIM>Countess</IIM>; I am pleas'd with these Foot-balls, which swell every moment, and sink again, and with these Worlds, which are continually striving and pushing one another: But above all, I am pleas'd to see how this justling keeps up the trade of Light, which is certainly the only correspondence that is between them.</P078>",
-      "source_segments": "",
-      "target_segments": "",
-      "explanations": ""
+      "source_segments": [],
+      "target_segments": [],
+      "explanations": []
     },
     {
       "chunk_id": 69,
