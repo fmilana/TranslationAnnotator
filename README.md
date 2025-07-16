@@ -55,12 +55,12 @@ The Python scripts have already been run and processed data is included. If you 
    python src/preprocess.py
    ```
 
-3. To make API calls to Anthropic to generate annotations:
+3. To make API calls and generate annotations:
    ```
    python src/call.py --translator [translator] --tag [tag] --model [model]
    ```
    
-   Note: Create a `.env` file in the root folder with your `ANTHROPIC_API_KEY` and/or `OPENAI_API_KEY`.
+   Note: Create a `.env` file in the root folder with your `ANTHROPIC_API_KEY`, `OPENAI_API_KEY` and/or `GEMINI_API_KEY`.
 
    **Translators:**
    - knight
