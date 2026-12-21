@@ -6,6 +6,7 @@ const path = require('node:path');
 const os = require('node:os');
 const JSZip = require('jszip');
 const http = require('node:http');
+const manifest = require('./data/recoveries.json');
 const web = path.resolve(process.argv[2] || '../../TranslationAnnotator-web');
 
 async function exercise(page, desktop) {
@@ -30,7 +31,7 @@ async function exercise(page, desktop) {
     await page.locator('.' + type + '-item').nth(index).click();
     await page.waitForSelector('#loadingScreen', {state:'hidden'});
   };
-  let checked = 0;
+  let checked = 0, recovered = 0, represented = 0, sharedClicks = 0;
   for (const [m, model] of ['gpt','claude','gemini'].entries()) {
     await choose('model', m);
     for (const [t, translator] of ['knight','behn','glanvill'].entries()) {
@@ -41,7 +42,63 @@ async function exercise(page, desktop) {
         await page.waitForFunction(count => document.querySelector('#aiCount').textContent === count,
           data.counts.ai + ' highlighted of ' + data.counts.proposed + ' proposed');
         assert.equal(await page.locator('#comparisonTableBody tr').count(), data.chunks.length);
-        assert.equal(await page.locator('td:nth-child(3) [data-index]').count(), data.counts.ai);
+        const pairs = manifest.datasets[model + '/' + translator + '_' + tag]?.pairs || [];
+        const observed = await page.evaluate(({pairs, expected}) => {
+          const rows = [...document.querySelectorAll('#comparisonTableBody tr')];
+          const ids = node => node.dataset.index.split(' ').map(Number);
+          let total = 0;
+          for (const row of rows) {
+            total += new Set([...row.cells[2].querySelectorAll('[data-index]')].flatMap(ids)).size;
+          }
+          if (total !== expected) throw Error('Wrong distinct proposal count');
+          let shared = 0;
+          for (const pair of pairs) {
+            const row = rows[pair.chunk];
+            const index = pair.index;
+            const both = [...row.querySelectorAll('[data-index]')]
+              .filter(node => ids(node).includes(index));
+            for (const cell of [row.cells[0], row.cells[2]]) {
+              const parts = both.filter(node => cell.contains(node));
+              if (!parts.length) throw Error('Missing recovered fragment');
+              const part = parts.find(node => ids(node).length > 1) || parts[0];
+              const group = ids(part);
+              part.click();
+              const popup = document.querySelector('#explanationPopup');
+              if (!popup || !popup.offsetWidth) throw Error('Missing popup');
+              if (group.length > 1) {
+                shared++;
+                popup.querySelector('.previous').click();
+                if (+popup.dataset.index !== group.at(-1)) throw Error('Previous failed');
+                popup.querySelector('.next').click();
+              }
+              for (const id of group) {
+                if (+popup.dataset.index !== id) throw Error('Wrong explanation order');
+                if (id === index) {
+                  if (popup.querySelector('.explanation-content').textContent !== pair.explanation ||
+                      popup.querySelector('h3').textContent !== 'Recovered annotation') {
+                    throw Error('Original explanation mismatch');
+                  }
+                  if (both.some(node => !node.classList.contains('linked')) ||
+                      row.querySelectorAll('.linked').length !== both.length) {
+                    throw Error('Incorrect fragment selection');
+                  }
+                }
+                if (group.length > 1) popup.querySelector('.next').click();
+              }
+              popup.querySelector('.close-button').click();
+              if (row.querySelector('.linked')) throw Error('Selection persisted after close');
+            }
+          }
+          return {shared, total};
+        }, {
+          expected: data.counts.ai,
+          pairs: pairs.map(pair => ({...pair, explanation: require(
+            './data/results/' + model + '/' + translator + '_' + tag + '.json'
+          ).chunks[pair.chunk].explanations[pair.index]}))
+        });
+        represented += observed.total;
+        recovered += pairs.length;
+        sharedClicks += observed.shared;
         assert.equal(await page.locator('td:nth-child(2) .highlight-text').count(), data.counts.manual);
         if (translator === 'knight') {
           assert.equal(await page.locator('td:nth-child(3) em').count(), 1);
@@ -50,7 +107,11 @@ async function exercise(page, desktop) {
       }
     }
   }
-  console.log(checked, 'comparisons verified');
+  assert.equal(checked, 54);
+  assert.equal(recovered, 235);
+  assert.equal(represented, 15630);
+  assert.ok(sharedClicks >= 216);
+  console.log({checked, recovered, represented, sharedClicks});
   let zip;
   const dir = await fs.mkdtemp(path.join(os.tmpdir(), 'annotator-smoke-'));
   try {
@@ -81,7 +142,8 @@ async function exercise(page, desktop) {
 }
 
 async function run() {
-  const desktop = await _electron.launch({args:[__dirname]});
+  const desktop = await _electron.launch(process.env.PACKAGED_APP
+    ? {executablePath: process.env.PACKAGED_APP} : {args:[__dirname]});
   try { await exercise(await desktop.firstWindow(), desktop); }
   finally { await desktop.close(); }
   const server = http.createServer(async (req, res) => {

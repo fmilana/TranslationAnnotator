@@ -1,6 +1,7 @@
 """Rebuild read-only viewer snapshots from historical results. No API calls."""
 import argparse
 import difflib
+import hashlib
 import json
 import re
 from collections import Counter
@@ -79,25 +80,97 @@ def locate(lines, quotes, report):
     return [sorted(spans) for spans in found]
 
 
-def render(text, spans, tag, side):
+def load_recoveries():
+    manifest = json.loads((DATA / 'recoveries.json').read_bytes())
+    grouped = {}
+    totals = Counter()
+    for key, entry in manifest['datasets'].items():
+        result = (DATA / f'results/{key}.json').read_bytes()
+        if hashlib.sha256(result).hexdigest() != entry['sha256']:
+            raise ValueError(f'Historical input changed for {key}')
+        rows = json.loads(result)['chunks']
+        grouped[key] = {}
+        for pair in entry['pairs']:
+            cid, index = pair['chunk'], pair['index']
+            row = rows[cid]
+            pairs = grouped[key].setdefault(cid, {})
+            sizes = {len(row[k]) for k in ('source_segments', 'target_segments', 'explanations')}
+            if (row['chunk_id'] != cid or index in pairs or len(sizes) != 1
+                    or index < 0 or not row['explanations'][index].strip()):
+                raise ValueError(f'Invalid recovery {key} {cid} {index}')
+            pairs[index] = pair
+            totals[pair['reason']] += 1
+    if totals != {'unmatched': 19, 'overlap': 216}:
+        raise ValueError(f'Unexpected recovery totals {totals}')
+    return grouped
+
+
+def apply_pairs(row, side, paras, lines, ranges, pairs):
+    # Match the baseline first. Replacing source positions for these IDs only
+    # leaves all other proposals at their original coordinates.
+    positions = {pid: p for p, (pid, _) in enumerate(paras)}
+    for spans in ranges:
+        if side == 'target' and any(i in pairs for _, _, i in spans):
+            raise ValueError('Recovery already present in baseline')
+        spans[:] = [span for span in spans if span[2] not in pairs]
+    for i, pair in pairs.items():
+        parts = []
+        previous = (-1, 0)
+        for pid, start, end, expected in pair[side]:
+            p = positions[pid]
+            if ((p, start) < previous or not 0 <= start < end <= len(lines[p])
+                    or lines[p][start:end] != expected):
+                raise ValueError(f'Invalid {side} offsets in {pid} for proposal {i}')
+            previous = (p, end)
+            ranges[p].append((start, end, i))
+            parts.append(expected)
+        quote = re.sub(r'</?P\d{3}>', '', row[side + '_segments'][i]).strip()
+        match = ' '.join(parts)
+        methods = {
+            'literal': match == quote,
+            'case': match.lower() == quote.lower(),
+            'spacing': match.split() == quote.split() or re.sub(r'\s+', '', match) == re.sub(r'\s+', '', quote),
+            'explicit ellipsis': parts == [s.strip() for s in re.split(r'\[?\.\.\.\]?', quote)],
+        }
+        if not parts or not methods[pair[side + '_method']]:
+            raise ValueError(f'Unverified {side} quote for proposal {i}')
+
+
+def fragments(spans):
+    """Split at every endpoint. Membership, not nesting, represents overlaps."""
+    points = sorted({point for a, b, _ in spans for point in (a, b)})
+    for a, b in zip(points, points[1:]):
+        ids = sorted(i for left, right, i in spans if left <= a and b <= right)
+        if ids:
+            yield a, b, ids
+
+
+def render(text, spans, tag, side, chunk_id=None):
     html, xml = [], []
     pos = 0
     kind = 'semi-highlight-text' if side == 'source' else 'highlight-text'
-    for a, b, i in spans:
+    # Manual tags can be empty, so retain their original boundaries.
+    pieces = fragments(spans) if chunk_id is not None else ((a, b, [i]) for a, b, i in spans)
+    for a, b, ids in pieces:
         prefix, content = escape(text[pos:a], False), escape(text[a:b], False)
-        attr = '' if side == 'manual' else f' data-index="{i}"'
+        attr = '' if side == 'manual' else ' data-index="' + ' '.join(map(str, ids)) + '"'
         html.append(f'{prefix}<span class="highlight-text-container">'
                     f'<span class="{kind} {tag}"{attr}>{content}</span></span>')
-        xml.append(f'{prefix}<{tag}>{content}</{tag}>')
+        refs = ''
+        if chunk_id is not None:
+            refs = ' refs="' + ' '.join(f'{chunk_id}.{i}' for i in ids) + '"'
+        xml.append(f'{prefix}<{tag}{refs}>{content}</{tag}>')
         pos = b
     suffix = escape(text[pos:], False)
     return ''.join(html) + suffix, ''.join(xml) + suffix
 
 
-def build(rows, tag, report):
+def build(rows, tag, report, recoveries=None):
     chunks, exports, source = [], [], []
     counts = dict(manual=0, ai=0, proposed=0)
     for row in rows:
+        pairs = (recoveries or {}).get(row['chunk_id'], {})
+
         def note(side, index, reason):
             report.append([row['chunk_id'], side, index, reason])
 
@@ -108,19 +181,30 @@ def build(rows, tag, report):
             note('pair', None, 'unequal lengths')
         counts['proposed'] += len(arrays[1])
         chunk = {'explanations': row['explanations']}
+        if pairs:
+            chunk['recovered'] = sorted(pairs)
         for side in ('source', 'target'):
             paras = paragraphs(row[side + '_manual'], row[side + '_ids'])
             lines = [MARK.sub('', value) for _, value in paras]
-            ranges = locate(lines, row[side + '_segments'], lambda i, why: note(side, i, why))
+            notes = []
+            ranges = locate(lines, row[side + '_segments'], lambda i, why: notes.append((i, why)))
+            for i, why in notes:
+                if i not in pairs:
+                    note(side, i, why)
+            if pairs:
+                if side == 'target' and any((i, pair['reason']) not in notes for i, pair in pairs.items()):
+                    raise ValueError('Baseline omission changed')
+                apply_pairs(row, side, paras, lines, ranges, pairs)
+            if side == 'target':
+                counts['ai'] += len({i for spans in ranges for _, _, i in spans})
             html, manual = [], []
             for (pid, raw), text, spans in zip(paras, lines, ranges):
-                body, xml = render(text, spans, tag, side)
+                body, xml = render(text, spans, tag, side, row['chunk_id'] if pairs else None)
                 html.append(f'<p>{pid}: {body}</p>')
                 if side == 'source':
                     source.append(f'<{pid}>{escape(text, False)}</{pid}>')
                     continue
                 exports.append(f'<{pid}>{xml}</{pid}>')
-                counts['ai'] += len(spans)
                 human = []
                 for m in re.finditer(f'<{tag}>(.*?)</{tag}>', raw, re.S):
                     a = len(MARK.sub('', raw[:m.start()]))
@@ -152,6 +236,7 @@ def build(rows, tag, report):
 
 def generate():
     files, review = {}, {}
+    recoveries = load_recoveries()
     for model, translator, tag in product(MODELS, TRANSLATORS, TAGS):
         key = f'{model}/{translator}_{tag}'
         rows = json.loads((DATA / f'results/{key}.json').read_bytes())['chunks']
@@ -168,17 +253,22 @@ def generate():
             if any(row[k] != v for k, v in expected.items()):
                 raise ValueError(f'Stale results for {key}, chunk {row["chunk_id"]}')
         review[key] = []
-        cache, lines, source = build(rows, tag, review[key])
+        cache, lines, source = build(rows, tag, review[key], recoveries.get(key))
         files[key + '.json'] = json.dumps(cache, ensure_ascii=False, separators=(',', ':'))
         counts = cache['counts']
-        if counts['ai'] != sum(c['aiHtml'].count('data-index=') for c in cache['chunks']):
+        displayed = sum(len({i for group in re.findall(r'data-index="([^"]+)"', c['aiHtml'])
+                             for i in group.split()}) for c in cache['chunks'])
+        if counts['ai'] != displayed:
             raise ValueError(key)
         for name, body in [(translator + '_' + tag, lines), ('fontenelle', source)]:
             inner = '\n'.join(body) + '\n'
             xml = '<?xml version="1.0" encoding="UTF-8"?>\n<root>\n' + inner + '</root>'
             root = ET.fromstring(xml)
-            if name != 'fontenelle' and len(root.findall('.//' + tag)) != counts['ai']:
-                raise ValueError(key)
+            if name != 'fontenelle':
+                tags = root.findall('.//' + tag)
+                refs = {ref for el in tags for ref in el.get('refs', '').split()}
+                if sum('refs' not in el.attrib for el in tags) + len(refs) != counts['ai']:
+                    raise ValueError(key)
             for ext, content in [('xml', xml), ('txt', inner.replace('&amp;', '&'))]:
                 path = f'extracted/{model}/{ext}/{name}.{ext}'
                 if files.setdefault(path, content) != content:

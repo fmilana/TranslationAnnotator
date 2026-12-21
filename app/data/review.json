@@ -49,18 +49,6 @@
       "approximate"
     ],
     [
-      16,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      16,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       17,
       "source",
       2,
@@ -101,18 +89,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      30,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      30,
-      "target",
-      4,
-      "overlap"
     ],
     [
       30,
@@ -193,18 +169,6 @@
       "approximate"
     ],
     [
-      52,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      52,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       54,
       "source",
       0,
@@ -243,18 +207,6 @@
       "approximate"
     ],
     [
-      5,
-      "source",
-      5,
-      "overlap"
-    ],
-    [
-      5,
-      "target",
-      5,
-      "overlap"
-    ],
-    [
       8,
       "target",
       4,
@@ -289,18 +241,6 @@
       "source",
       9,
       "approximate"
-    ],
-    [
-      17,
-      "target",
-      2,
-      "unmatched"
-    ],
-    [
-      17,
-      "target",
-      5,
-      "unmatched"
     ],
     [
       17,
@@ -389,12 +329,6 @@
     [
       34,
       "source",
-      7,
-      "overlap"
-    ],
-    [
-      34,
-      "source",
       4,
       "approximate"
     ],
@@ -403,12 +337,6 @@
       "source",
       5,
       "approximate"
-    ],
-    [
-      34,
-      "target",
-      7,
-      "overlap"
     ],
     [
       34,
@@ -743,12 +671,6 @@
       "unmatched"
     ],
     [
-      52,
-      "target",
-      1,
-      "unmatched"
-    ],
-    [
       54,
       "source",
       3,
@@ -1033,12 +955,6 @@
     [
       5,
       "source",
-      3,
-      "overlap"
-    ],
-    [
-      5,
-      "source",
       5,
       "approximate"
     ],
@@ -1047,12 +963,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      5,
-      "target",
-      3,
-      "overlap"
     ],
     [
       6,
@@ -1065,12 +975,6 @@
       "source",
       4,
       "unmatched"
-    ],
-    [
-      8,
-      "target",
-      3,
-      "overlap"
     ],
     [
       9,
@@ -1131,12 +1035,6 @@
       "source",
       3,
       "approximate"
-    ],
-    [
-      26,
-      "target",
-      1,
-      "overlap"
     ],
     [
       29,
@@ -1229,24 +1127,6 @@
       "approximate"
     ],
     [
-      47,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      51,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      51,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       54,
       "source",
       0,
@@ -1301,18 +1181,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      4,
-      "source",
-      7,
-      "overlap"
-    ],
-    [
-      4,
-      "target",
-      7,
-      "overlap"
     ],
     [
       6,
@@ -1375,18 +1243,6 @@
       "unmatched"
     ],
     [
-      26,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      26,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       30,
       "source",
       2,
@@ -1399,34 +1255,10 @@
       "approximate"
     ],
     [
-      30,
-      "source",
-      1,
-      "approximate"
-    ],
-    [
-      30,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       32,
       "source",
       0,
       "approximate"
-    ],
-    [
-      36,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      36,
-      "target",
-      1,
-      "overlap"
     ],
     [
       38,
@@ -1465,18 +1297,6 @@
       "empty"
     ],
     [
-      46,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      46,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       47,
       "source",
       0,
@@ -1485,25 +1305,7 @@
     [
       54,
       "source",
-      3,
-      "unmatched"
-    ],
-    [
-      54,
-      "source",
       1,
-      "overlap"
-    ],
-    [
-      54,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      54,
-      "target",
-      3,
       "overlap"
     ],
     [
@@ -2151,12 +1953,6 @@
     [
       5,
       "source",
-      5,
-      "overlap"
-    ],
-    [
-      5,
-      "source",
       1,
       "approximate"
     ],
@@ -2165,12 +1961,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      5,
-      "target",
-      5,
-      "overlap"
     ],
     [
       6,
@@ -2183,12 +1973,6 @@
       "target",
       0,
       "unmatched"
-    ],
-    [
-      11,
-      "target",
-      7,
-      "overlap"
     ],
     [
       13,
@@ -2245,18 +2029,6 @@
       "unmatched"
     ],
     [
-      37,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      37,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       38,
       "source",
       1,
@@ -2273,12 +2045,6 @@
       "target",
       2,
       "approximate"
-    ],
-    [
-      44,
-      "target",
-      3,
-      "overlap"
     ],
     [
       45,
@@ -2324,45 +2090,15 @@
     ],
     [
       67,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      67,
       "target",
       1,
       "approximate"
-    ],
-    [
-      67,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      69,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      69,
-      "target",
-      2,
-      "overlap"
     ],
     [
       73,
       "target",
       2,
       "unmatched"
-    ],
-    [
-      73,
-      "target",
-      6,
-      "overlap"
     ],
     [
       73,
@@ -2663,12 +2399,6 @@
       "approximate"
     ],
     [
-      53,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       54,
       "source",
       0,
@@ -2739,12 +2469,6 @@
     [
       2,
       "target",
-      2,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
       4,
       "approximate"
     ],
@@ -2789,18 +2513,6 @@
       "source",
       1,
       "unmatched"
-    ],
-    [
-      18,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      18,
-      "target",
-      4,
-      "overlap"
     ],
     [
       18,
@@ -3269,18 +2981,6 @@
       "approximate"
     ],
     [
-      22,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      22,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
       29,
       "source",
       4,
@@ -3529,18 +3229,6 @@
       "unmatched"
     ],
     [
-      54,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      54,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       55,
       "source",
       1,
@@ -3613,18 +3301,6 @@
       "approximate"
     ],
     [
-      87,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      87,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       88,
       "target",
       0,
@@ -3650,18 +3326,6 @@
     ]
   ],
   "claude/knight_SC": [
-    [
-      4,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      4,
-      "target",
-      3,
-      "overlap"
-    ],
     [
       7,
       "source",
@@ -3692,12 +3356,6 @@
       6,
       "source",
       0,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      1,
       "overlap"
     ],
     [
@@ -3767,18 +3425,6 @@
       "unmatched"
     ],
     [
-      36,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      36,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
       37,
       "source",
       2,
@@ -3843,18 +3489,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      60,
-      "source",
-      1,
-      "approximate"
-    ],
-    [
-      60,
-      "target",
-      1,
-      "overlap"
     ],
     [
       68,
@@ -4039,18 +3673,6 @@
       "approximate"
     ],
     [
-      39,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      39,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
       43,
       "target",
       2,
@@ -4073,12 +3695,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      47,
-      "target",
-      3,
-      "overlap"
     ],
     [
       47,
@@ -4129,18 +3745,6 @@
       "source",
       21,
       "approximate"
-    ],
-    [
-      8,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      8,
-      "target",
-      1,
-      "overlap"
     ],
     [
       12,
@@ -4233,12 +3837,6 @@
       "approximate"
     ],
     [
-      23,
-      "target",
-      6,
-      "overlap"
-    ],
-    [
       24,
       "source",
       13,
@@ -4269,24 +3867,6 @@
       "approximate"
     ],
     [
-      33,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      33,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
-      34,
-      "source",
-      4,
-      "unmatched"
-    ],
-    [
       34,
       "source",
       6,
@@ -4303,12 +3883,6 @@
       "source",
       16,
       "approximate"
-    ],
-    [
-      34,
-      "target",
-      4,
-      "unmatched"
     ],
     [
       37,
@@ -4333,12 +3907,6 @@
       "target",
       7,
       "approximate"
-    ],
-    [
-      43,
-      "target",
-      6,
-      "overlap"
     ],
     [
       44,
@@ -4377,24 +3945,6 @@
       "approximate"
     ],
     [
-      52,
-      "source",
-      11,
-      "overlap"
-    ],
-    [
-      52,
-      "target",
-      11,
-      "overlap"
-    ],
-    [
-      54,
-      "source",
-      5,
-      "approximate"
-    ],
-    [
       54,
       "source",
       3,
@@ -4415,32 +3965,14 @@
     [
       54,
       "target",
-      5,
-      "overlap"
-    ],
-    [
-      54,
-      "target",
       16,
       "approximate"
     ],
     [
       57,
       "source",
-      4,
-      "overlap"
-    ],
-    [
-      57,
-      "source",
       0,
       "approximate"
-    ],
-    [
-      57,
-      "target",
-      4,
-      "overlap"
     ],
     [
       57,
@@ -4467,18 +3999,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      31,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      31,
-      "target",
-      1,
-      "overlap"
     ],
     [
       36,
@@ -4567,27 +4087,9 @@
   ],
   "gemini/behn_RW": [
     [
-      1,
-      "source",
-      18,
-      "overlap"
-    ],
-    [
-      1,
-      "target",
-      18,
-      "overlap"
-    ],
-    [
       2,
       "source",
       3,
-      "overlap"
-    ],
-    [
-      2,
-      "source",
-      5,
       "overlap"
     ],
     [
@@ -4595,18 +4097,6 @@
       "target",
       3,
       "unmatched"
-    ],
-    [
-      2,
-      "target",
-      5,
-      "overlap"
-    ],
-    [
-      3,
-      "target",
-      6,
-      "overlap"
     ],
     [
       8,
@@ -4843,31 +4333,7 @@
     [
       1,
       "source",
-      15,
-      "overlap"
-    ],
-    [
-      1,
-      "source",
-      19,
-      "overlap"
-    ],
-    [
-      1,
-      "source",
       24,
-      "overlap"
-    ],
-    [
-      1,
-      "target",
-      15,
-      "overlap"
-    ],
-    [
-      1,
-      "target",
-      19,
       "overlap"
     ],
     [
@@ -5001,66 +4467,6 @@
       "source",
       11,
       "approximate"
-    ],
-    [
-      6,
-      "source",
-      10,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      19,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      21,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      22,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      27,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      10,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      19,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      21,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      22,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      27,
-      "overlap"
     ],
     [
       7,
@@ -5287,32 +4693,8 @@
     [
       29,
       "source",
-      8,
-      "overlap"
-    ],
-    [
-      29,
-      "source",
-      12,
-      "overlap"
-    ],
-    [
-      29,
-      "source",
       3,
       "approximate"
-    ],
-    [
-      29,
-      "target",
-      8,
-      "overlap"
-    ],
-    [
-      29,
-      "target",
-      12,
-      "overlap"
     ],
     [
       29,
@@ -5347,44 +4729,8 @@
     [
       33,
       "source",
-      2,
-      "overlap"
-    ],
-    [
-      33,
-      "source",
-      8,
-      "overlap"
-    ],
-    [
-      33,
-      "source",
-      12,
-      "overlap"
-    ],
-    [
-      33,
-      "source",
       3,
       "approximate"
-    ],
-    [
-      33,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      33,
-      "target",
-      8,
-      "overlap"
-    ],
-    [
-      33,
-      "target",
-      12,
-      "overlap"
     ],
     [
       34,
@@ -5448,45 +4794,9 @@
     ],
     [
       35,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      35,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      35,
-      "source",
-      6,
-      "overlap"
-    ],
-    [
-      35,
-      "target",
-      6,
-      "overlap"
-    ],
-    [
-      35,
       "target",
       2,
       "approximate"
-    ],
-    [
-      35,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      35,
-      "target",
-      4,
-      "overlap"
     ],
     [
       36,
@@ -5729,18 +5039,6 @@
       "approximate"
     ],
     [
-      52,
-      "source",
-      12,
-      "overlap"
-    ],
-    [
-      52,
-      "target",
-      12,
-      "overlap"
-    ],
-    [
       53,
       "source",
       2,
@@ -5773,20 +5071,8 @@
     [
       57,
       "source",
-      9,
-      "overlap"
-    ],
-    [
-      57,
-      "source",
       0,
       "approximate"
-    ],
-    [
-      57,
-      "target",
-      9,
-      "overlap"
     ],
     [
       57,
@@ -5823,12 +5109,6 @@
       "source",
       14,
       "approximate"
-    ],
-    [
-      58,
-      "target",
-      3,
-      "unmatched"
     ]
   ],
   "gemini/glanvill_IIM": [
@@ -5837,36 +5117,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      2,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      7,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      10,
-      "overlap"
-    ],
-    [
-      5,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      5,
-      "target",
-      4,
-      "overlap"
     ],
     [
       6,
@@ -6013,12 +5263,6 @@
       "approximate"
     ],
     [
-      59,
-      "target",
-      7,
-      "overlap"
-    ],
-    [
       64,
       "source",
       0,
@@ -6075,21 +5319,9 @@
       "approximate"
     ],
     [
-      5,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
       6,
       "source",
       2,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      3,
       "overlap"
     ],
     [
@@ -6117,12 +5349,6 @@
       "approximate"
     ],
     [
-      13,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       14,
       "source",
       7,
@@ -6139,42 +5365,6 @@
       "target",
       2,
       "unmatched"
-    ],
-    [
-      17,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      17,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      20,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      20,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      20,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      20,
-      "target",
-      4,
-      "overlap"
     ],
     [
       21,
@@ -6229,12 +5419,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      30,
-      "target",
-      4,
-      "unmatched"
     ],
     [
       31,
@@ -6307,18 +5491,6 @@
       "source",
       13,
       "approximate"
-    ],
-    [
-      45,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      45,
-      "target",
-      1,
-      "overlap"
     ],
     [
       46,
@@ -6449,24 +5621,6 @@
       "approximate"
     ],
     [
-      21,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      26,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      26,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       30,
       "source",
       1,
@@ -6579,32 +5733,14 @@
     [
       10,
       "source",
-      2,
-      "overlap"
-    ],
-    [
-      10,
-      "source",
       6,
       "approximate"
-    ],
-    [
-      10,
-      "target",
-      2,
-      "overlap"
     ],
     [
       11,
       "source",
       1,
       "approximate"
-    ],
-    [
-      11,
-      "target",
-      2,
-      "unmatched"
     ],
     [
       12,
@@ -6677,12 +5813,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      30,
-      "target",
-      1,
-      "overlap"
     ],
     [
       31,
@@ -6777,18 +5907,6 @@
       "approximate"
     ],
     [
-      8,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      36,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       38,
       "source",
       1,
@@ -6799,18 +5917,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      55,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      55,
-      "target",
-      4,
-      "overlap"
     ],
     [
       64,
@@ -7175,30 +6281,6 @@
       "overlap"
     ],
     [
-      51,
-      "source",
-      5,
-      "overlap"
-    ],
-    [
-      51,
-      "source",
-      11,
-      "overlap"
-    ],
-    [
-      51,
-      "target",
-      5,
-      "overlap"
-    ],
-    [
-      51,
-      "target",
-      11,
-      "overlap"
-    ],
-    [
       52,
       "source",
       2,
@@ -7263,18 +6345,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      64,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      64,
-      "target",
-      3,
-      "overlap"
     ],
     [
       65,
@@ -7393,20 +6463,8 @@
     [
       70,
       "source",
-      2,
-      "overlap"
-    ],
-    [
-      70,
-      "source",
       0,
       "approximate"
-    ],
-    [
-      70,
-      "target",
-      2,
-      "overlap"
     ],
     [
       72,
@@ -7447,56 +6505,8 @@
     [
       73,
       "source",
-      33,
-      "overlap"
-    ],
-    [
-      73,
-      "source",
-      38,
-      "overlap"
-    ],
-    [
-      73,
-      "source",
-      41,
-      "overlap"
-    ],
-    [
-      73,
-      "source",
-      48,
-      "overlap"
-    ],
-    [
-      73,
-      "source",
       29,
       "approximate"
-    ],
-    [
-      73,
-      "target",
-      33,
-      "overlap"
-    ],
-    [
-      73,
-      "target",
-      38,
-      "overlap"
-    ],
-    [
-      73,
-      "target",
-      41,
-      "overlap"
-    ],
-    [
-      73,
-      "target",
-      48,
-      "overlap"
     ],
     [
       74,
@@ -7579,18 +6589,6 @@
       "approximate"
     ],
     [
-      75,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      80,
-      "target",
-      0,
-      "unmatched"
-    ],
-    [
       85,
       "target",
       0,
@@ -7607,12 +6605,6 @@
       "target",
       null,
       "P100 absent from model input"
-    ],
-    [
-      89,
-      "target",
-      0,
-      "unmatched"
     ],
     [
       91,
@@ -7695,30 +6687,6 @@
       "approximate"
     ],
     [
-      44,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      44,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      52,
-      "source",
-      6,
-      "overlap"
-    ],
-    [
-      52,
-      "target",
-      6,
-      "overlap"
-    ],
-    [
       53,
       "target",
       2,
@@ -7729,18 +6697,6 @@
       "source",
       8,
       "approximate"
-    ],
-    [
-      57,
-      "source",
-      7,
-      "overlap"
-    ],
-    [
-      57,
-      "target",
-      7,
-      "overlap"
     ],
     [
       68,
@@ -7755,34 +6711,10 @@
       "approximate"
     ],
     [
-      77,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      77,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       80,
       "target",
       0,
       "approximate"
-    ],
-    [
-      83,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      83,
-      "target",
-      1,
-      "overlap"
     ],
     [
       84,
@@ -7795,18 +6727,6 @@
       "source",
       8,
       "approximate"
-    ],
-    [
-      84,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
-      84,
-      "target",
-      5,
-      "overlap"
     ],
     [
       87,
@@ -7939,12 +6859,6 @@
       "overlap"
     ],
     [
-      80,
-      "target",
-      0,
-      "unmatched"
-    ],
-    [
       88,
       "target",
       null,
@@ -7979,42 +6893,6 @@
   ],
   "gemini/knight_UP": [
     [
-      1,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      1,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      2,
-      "source",
-      11,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      11,
-      "overlap"
-    ],
-    [
-      4,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      4,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       6,
       "source",
       2,
@@ -8023,20 +6901,8 @@
     [
       10,
       "source",
-      5,
-      "overlap"
-    ],
-    [
-      10,
-      "source",
       2,
       "approximate"
-    ],
-    [
-      10,
-      "target",
-      5,
-      "overlap"
     ],
     [
       12,
@@ -8073,18 +6939,6 @@
       "source",
       4,
       "approximate"
-    ],
-    [
-      27,
-      "source",
-      13,
-      "overlap"
-    ],
-    [
-      27,
-      "target",
-      13,
-      "overlap"
     ],
     [
       31,
@@ -8131,56 +6985,8 @@
     [
       39,
       "source",
-      7,
-      "overlap"
-    ],
-    [
-      39,
-      "source",
-      8,
-      "overlap"
-    ],
-    [
-      39,
-      "source",
-      12,
-      "overlap"
-    ],
-    [
-      39,
-      "source",
-      13,
-      "overlap"
-    ],
-    [
-      39,
-      "source",
       4,
       "approximate"
-    ],
-    [
-      39,
-      "target",
-      7,
-      "overlap"
-    ],
-    [
-      39,
-      "target",
-      8,
-      "overlap"
-    ],
-    [
-      39,
-      "target",
-      12,
-      "overlap"
-    ],
-    [
-      39,
-      "target",
-      13,
-      "overlap"
     ],
     [
       40,
@@ -8203,42 +7009,6 @@
     [
       41,
       "source",
-      3,
-      "overlap"
-    ],
-    [
-      44,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      44,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      47,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      47,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      53,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      53,
-      "target",
       3,
       "overlap"
     ],
@@ -8279,18 +7049,6 @@
       "approximate"
     ],
     [
-      64,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      64,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
       67,
       "source",
       5,
@@ -8319,18 +7077,6 @@
       "target",
       0,
       "approximate"
-    ],
-    [
-      82,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      82,
-      "target",
-      1,
-      "overlap"
     ],
     [
       84,
@@ -8409,12 +7155,6 @@
     [
       5,
       "source",
-      13,
-      "overlap"
-    ],
-    [
-      5,
-      "source",
       14,
       "approximate"
     ],
@@ -8443,12 +7183,6 @@
       "approximate"
     ],
     [
-      5,
-      "target",
-      13,
-      "overlap"
-    ],
-    [
       7,
       "target",
       2,
@@ -8475,12 +7209,6 @@
     [
       17,
       "source",
-      14,
-      "overlap"
-    ],
-    [
-      17,
-      "source",
       17,
       "approximate"
     ],
@@ -8495,18 +7223,6 @@
       "source",
       5,
       "approximate"
-    ],
-    [
-      17,
-      "target",
-      8,
-      "unmatched"
-    ],
-    [
-      17,
-      "target",
-      14,
-      "overlap"
     ],
     [
       17,
@@ -8593,18 +7309,6 @@
       "approximate"
     ],
     [
-      36,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      36,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       37,
       "source",
       2,
@@ -8683,12 +7387,6 @@
       "approximate"
     ],
     [
-      47,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       49,
       "source",
       0,
@@ -8757,12 +7455,6 @@
     [
       58,
       "target",
-      0,
-      "unmatched"
-    ],
-    [
-      58,
-      "target",
       16,
       "approximate"
     ],
@@ -8787,12 +7479,6 @@
       "approximate"
     ],
     [
-      5,
-      "target",
-      11,
-      "overlap"
-    ],
-    [
       11,
       "source",
       2,
@@ -8807,20 +7493,8 @@
     [
       14,
       "source",
-      7,
-      "overlap"
-    ],
-    [
-      14,
-      "source",
       3,
       "approximate"
-    ],
-    [
-      14,
-      "target",
-      7,
-      "overlap"
     ],
     [
       17,
@@ -9015,12 +7689,6 @@
       "approximate"
     ],
     [
-      34,
-      "target",
-      6,
-      "overlap"
-    ],
-    [
       35,
       "target",
       2,
@@ -9121,12 +7789,6 @@
       "source",
       11,
       "approximate"
-    ],
-    [
-      47,
-      "target",
-      4,
-      "overlap"
     ],
     [
       47,
@@ -9305,22 +7967,10 @@
       "overlap"
     ],
     [
-      8,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       14,
       "source",
       3,
       "approximate"
-    ],
-    [
-      17,
-      "source",
-      2,
-      "overlap"
     ],
     [
       17,
@@ -9333,18 +7983,6 @@
       "source",
       5,
       "approximate"
-    ],
-    [
-      17,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      17,
-      "target",
-      13,
-      "overlap"
     ],
     [
       17,
@@ -9469,12 +8107,6 @@
   ],
   "gpt/behn_RW": [
     [
-      3,
-      "target",
-      2,
-      "unmatched"
-    ],
-    [
       5,
       "target",
       9,
@@ -9557,12 +8189,6 @@
       "source",
       3,
       "approximate"
-    ],
-    [
-      23,
-      "target",
-      2,
-      "overlap"
     ],
     [
       24,
@@ -9659,24 +8285,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      48,
-      "source",
-      6,
-      "overlap"
-    ],
-    [
-      48,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      48,
-      "target",
-      6,
-      "overlap"
     ],
     [
       54,
@@ -9777,78 +8385,6 @@
       "empty"
     ],
     [
-      6,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      5,
-      "overlap"
-    ],
-    [
-      6,
-      "source",
-      6,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      4,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      5,
-      "overlap"
-    ],
-    [
-      6,
-      "target",
-      6,
-      "overlap"
-    ],
-    [
       11,
       "source",
       0,
@@ -9885,12 +8421,6 @@
       "approximate"
     ],
     [
-      22,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       24,
       "source",
       3,
@@ -9909,22 +8439,10 @@
       "approximate"
     ],
     [
-      29,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
       30,
       "source",
       3,
       "approximate"
-    ],
-    [
-      34,
-      "target",
-      0,
-      "unmatched"
     ],
     [
       37,
@@ -9995,12 +8513,6 @@
     [
       57,
       "target",
-      2,
-      "unmatched"
-    ],
-    [
-      57,
-      "target",
       0,
       "approximate"
     ],
@@ -10047,12 +8559,6 @@
       "source",
       12,
       "approximate"
-    ],
-    [
-      1,
-      "target",
-      1,
-      "overlap"
     ],
     [
       3,
@@ -10277,12 +8783,6 @@
       "unmatched"
     ],
     [
-      28,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
       29,
       "source",
       0,
@@ -10315,20 +8815,8 @@
     [
       33,
       "source",
-      3,
-      "approximate"
-    ],
-    [
-      33,
-      "source",
       1,
       "approximate"
-    ],
-    [
-      33,
-      "target",
-      3,
-      "overlap"
     ],
     [
       34,
@@ -10471,20 +8959,8 @@
     [
       45,
       "source",
-      3,
-      "overlap"
-    ],
-    [
-      45,
-      "source",
       6,
       "approximate"
-    ],
-    [
-      45,
-      "target",
-      3,
-      "overlap"
     ],
     [
       47,
@@ -10509,30 +8985,6 @@
       "source",
       5,
       "approximate"
-    ],
-    [
-      47,
-      "source",
-      1,
-      "approximate"
-    ],
-    [
-      47,
-      "source",
-      2,
-      "approximate"
-    ],
-    [
-      47,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      47,
-      "target",
-      2,
-      "overlap"
     ],
     [
       47,
@@ -10577,12 +9029,6 @@
       "approximate"
     ],
     [
-      55,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       57,
       "source",
       0,
@@ -10616,12 +9062,6 @@
       58,
       "source",
       2,
-      "overlap"
-    ],
-    [
-      58,
-      "target",
-      3,
       "overlap"
     ],
     [
@@ -10723,12 +9163,6 @@
       "approximate"
     ],
     [
-      4,
-      "target",
-      17,
-      "overlap"
-    ],
-    [
       5,
       "source",
       2,
@@ -10739,18 +9173,6 @@
       "source",
       4,
       "approximate"
-    ],
-    [
-      8,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      8,
-      "target",
-      1,
-      "overlap"
     ],
     [
       10,
@@ -10771,12 +9193,6 @@
       "unmatched"
     ],
     [
-      10,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
       11,
       "source",
       11,
@@ -10813,12 +9229,6 @@
       "approximate"
     ],
     [
-      13,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       14,
       "source",
       3,
@@ -10829,12 +9239,6 @@
       "source",
       5,
       "approximate"
-    ],
-    [
-      23,
-      "target",
-      2,
-      "overlap"
     ],
     [
       26,
@@ -10885,28 +9289,10 @@
       "approximate"
     ],
     [
-      39,
-      "target",
-      0,
-      "overlap"
-    ],
-    [
       41,
       "source",
       1,
       "approximate"
-    ],
-    [
-      42,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      42,
-      "target",
-      2,
-      "overlap"
     ],
     [
       43,
@@ -10921,12 +9307,6 @@
       "overlap"
     ],
     [
-      45,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       46,
       "source",
       2,
@@ -10937,12 +9317,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      52,
-      "target",
-      0,
-      "unmatched"
     ],
     [
       53,
@@ -11025,12 +9399,6 @@
   ],
   "gpt/glanvill_LS": [
     [
-      1,
-      "target",
-      4,
-      "unmatched"
-    ],
-    [
       2,
       "source",
       0,
@@ -11073,12 +9441,6 @@
       "approximate"
     ],
     [
-      6,
-      "target",
-      10,
-      "overlap"
-    ],
-    [
       10,
       "source",
       4,
@@ -11109,12 +9471,6 @@
       "empty"
     ],
     [
-      13,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       14,
       "source",
       3,
@@ -11123,20 +9479,8 @@
     [
       19,
       "target",
-      3,
-      "overlap"
-    ],
-    [
-      19,
-      "target",
       7,
       "approximate"
-    ],
-    [
-      21,
-      "target",
-      1,
-      "overlap"
     ],
     [
       24,
@@ -11271,40 +9615,16 @@
       "approximate"
     ],
     [
-      33,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      35,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       36,
       "source",
       0,
       "approximate"
-    ],
-    [
-      36,
-      "target",
-      1,
-      "overlap"
     ],
     [
       38,
       "source",
       2,
       "approximate"
-    ],
-    [
-      39,
-      "target",
-      0,
-      "overlap"
     ],
     [
       40,
@@ -11377,12 +9697,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      47,
-      "target",
-      1,
-      "overlap"
     ],
     [
       49,
@@ -11487,12 +9801,6 @@
       "approximate"
     ],
     [
-      70,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       71,
       "source",
       0,
@@ -11537,18 +9845,6 @@
   ],
   "gpt/glanvill_NCE": [
     [
-      2,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       3,
       "source",
       1,
@@ -11577,30 +9873,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      10,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      10,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      11,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      11,
-      "target",
-      1,
-      "overlap"
     ],
     [
       13,
@@ -11643,18 +9915,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      28,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      28,
-      "target",
-      2,
-      "overlap"
     ],
     [
       30,
@@ -11705,12 +9965,6 @@
       "approximate"
     ],
     [
-      42,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       48,
       "source",
       1,
@@ -11745,18 +9999,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      65,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      65,
-      "target",
-      3,
-      "overlap"
     ],
     [
       67,
@@ -11801,30 +10043,6 @@
       "pair",
       null,
       "unequal lengths"
-    ],
-    [
-      2,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      4,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      4,
-      "target",
-      7,
-      "overlap"
     ],
     [
       5,
@@ -11885,12 +10103,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      26,
-      "target",
-      1,
-      "overlap"
     ],
     [
       27,
@@ -12057,12 +10269,6 @@
       "approximate"
     ],
     [
-      6,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       11,
       "source",
       10,
@@ -12091,12 +10297,6 @@
       "target",
       4,
       "empty"
-    ],
-    [
-      21,
-      "target",
-      6,
-      "overlap"
     ],
     [
       27,
@@ -12141,22 +10341,10 @@
       "approximate"
     ],
     [
-      41,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       45,
       "target",
       2,
       "empty"
-    ],
-    [
-      46,
-      "target",
-      1,
-      "overlap"
     ],
     [
       47,
@@ -12183,22 +10371,10 @@
       "approximate"
     ],
     [
-      59,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       60,
       "source",
       0,
       "approximate"
-    ],
-    [
-      61,
-      "target",
-      1,
-      "overlap"
     ],
     [
       64,
@@ -12395,18 +10571,6 @@
       "approximate"
     ],
     [
-      39,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      39,
-      "target",
-      0,
-      "overlap"
-    ],
-    [
       40,
       "source",
       1,
@@ -12423,18 +10587,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      41,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      41,
-      "target",
-      4,
-      "overlap"
     ],
     [
       43,
@@ -12495,18 +10647,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      50,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      50,
-      "target",
-      3,
-      "overlap"
     ],
     [
       52,
@@ -12595,18 +10735,6 @@
   ],
   "gpt/knight_IIM": [
     [
-      1,
-      "source",
-      8,
-      "overlap"
-    ],
-    [
-      1,
-      "target",
-      8,
-      "overlap"
-    ],
-    [
       8,
       "source",
       1,
@@ -12639,20 +10767,8 @@
     [
       27,
       "source",
-      4,
-      "overlap"
-    ],
-    [
-      27,
-      "source",
       1,
       "approximate"
-    ],
-    [
-      27,
-      "target",
-      4,
-      "overlap"
     ],
     [
       28,
@@ -12679,18 +10795,6 @@
       "overlap"
     ],
     [
-      33,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      33,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       35,
       "source",
       0,
@@ -12707,12 +10811,6 @@
       "source",
       3,
       "approximate"
-    ],
-    [
-      36,
-      "target",
-      4,
-      "overlap"
     ],
     [
       37,
@@ -12873,18 +10971,6 @@
       "approximate"
     ],
     [
-      5,
-      "target",
-      9,
-      "overlap"
-    ],
-    [
-      5,
-      "target",
-      12,
-      "overlap"
-    ],
-    [
       10,
       "source",
       4,
@@ -12907,18 +10993,6 @@
       "source",
       3,
       "approximate"
-    ],
-    [
-      26,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      26,
-      "target",
-      7,
-      "overlap"
     ],
     [
       27,
@@ -12967,24 +11041,6 @@
       "source",
       9,
       "approximate"
-    ],
-    [
-      36,
-      "target",
-      8,
-      "overlap"
-    ],
-    [
-      36,
-      "target",
-      10,
-      "overlap"
-    ],
-    [
-      36,
-      "target",
-      11,
-      "overlap"
     ],
     [
       37,
@@ -13057,12 +11113,6 @@
       "source",
       3,
       "approximate"
-    ],
-    [
-      53,
-      "target",
-      11,
-      "overlap"
     ],
     [
       54,
@@ -13231,12 +11281,6 @@
       "source",
       9,
       "approximate"
-    ],
-    [
-      92,
-      "target",
-      0,
-      "unmatched"
     ]
   ],
   "gpt/knight_NCE": [
@@ -13261,32 +11305,8 @@
     [
       2,
       "source",
-      5,
-      "overlap"
-    ],
-    [
-      2,
-      "source",
-      3,
-      "overlap"
-    ],
-    [
-      2,
-      "source",
       12,
       "approximate"
-    ],
-    [
-      2,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      5,
-      "overlap"
     ],
     [
       3,
@@ -13301,33 +11321,9 @@
       "approximate"
     ],
     [
-      14,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      14,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
-      17,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
       17,
       "source",
       4,
-      "overlap"
-    ],
-    [
-      17,
-      "target",
-      1,
       "overlap"
     ],
     [
@@ -13380,20 +11376,8 @@
     ],
     [
       38,
-      "source",
-      4,
-      "overlap"
-    ],
-    [
-      38,
       "target",
       2,
-      "overlap"
-    ],
-    [
-      38,
-      "target",
-      4,
       "overlap"
     ],
     [
@@ -13407,30 +11391,6 @@
       "source",
       0,
       "approximate"
-    ],
-    [
-      47,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      47,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      47,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      47,
-      "target",
-      2,
-      "overlap"
     ],
     [
       51,
@@ -13455,30 +11415,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      62,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      62,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
-      64,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      64,
-      "target",
-      1,
-      "overlap"
     ],
     [
       68,
@@ -13531,24 +11467,6 @@
       "approximate"
     ],
     [
-      2,
-      "target",
-      3,
-      "overlap"
-    ],
-    [
-      3,
-      "source",
-      2,
-      "overlap"
-    ],
-    [
-      3,
-      "target",
-      2,
-      "overlap"
-    ],
-    [
       6,
       "source",
       1,
@@ -13571,12 +11489,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      26,
-      "target",
-      1,
-      "overlap"
     ],
     [
       29,
@@ -13605,12 +11517,6 @@
     [
       36,
       "source",
-      3,
-      "overlap"
-    ],
-    [
-      36,
-      "source",
       0,
       "approximate"
     ],
@@ -13619,12 +11525,6 @@
       "source",
       1,
       "approximate"
-    ],
-    [
-      36,
-      "target",
-      3,
-      "overlap"
     ],
     [
       36,
@@ -13711,12 +11611,6 @@
       "P100 absent from model input"
     ],
     [
-      89,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       90,
       "source",
       2,
@@ -13743,12 +11637,6 @@
       "approximate"
     ],
     [
-      8,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       14,
       "source",
       0,
@@ -13767,22 +11655,10 @@
       "approximate"
     ],
     [
-      29,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       36,
       "source",
       0,
       "approximate"
-    ],
-    [
-      40,
-      "target",
-      0,
-      "unmatched"
     ],
     [
       42,
@@ -13801,12 +11677,6 @@
       "target",
       0,
       "empty"
-    ],
-    [
-      60,
-      "target",
-      1,
-      "overlap"
     ],
     [
       68,
@@ -13877,18 +11747,6 @@
       "unequal lengths"
     ],
     [
-      2,
-      "source",
-      1,
-      "overlap"
-    ],
-    [
-      2,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       4,
       "source",
       17,
@@ -13943,12 +11801,6 @@
       "approximate"
     ],
     [
-      33,
-      "target",
-      1,
-      "overlap"
-    ],
-    [
       39,
       "source",
       3,
@@ -13971,12 +11823,6 @@
       "source",
       2,
       "approximate"
-    ],
-    [
-      47,
-      "target",
-      1,
-      "overlap"
     ],
     [
       49,

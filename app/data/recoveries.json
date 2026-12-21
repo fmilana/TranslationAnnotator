@@ -1,0 +1,5719 @@
+{
+  "baseline": "78ad2d09f08dfe8455f9445cd22c715b5372c945",
+  "datasets": {
+    "claude/behn_IIM": {
+      "sha256": "533b48104d6c56d0a9dbb9193fd8d8b18f57fae4eb197c5d81b86d3e35c06cdf",
+      "pairs": [
+        {
+          "chunk": 16,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P033",
+              734,
+              745,
+              "Porphirites"
+            ]
+          ],
+          "target": [
+            [
+              "P024",
+              709,
+              723,
+              "Porphory-Hills"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 30,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P058",
+              1319,
+              1516,
+              "les Habitans voyent le Soleil comme un grand poêle ardent, peu éloigné de leurs testes, & qui va d'une rapidité prodigieuse. Cela en est mieux pour eux, car apparemment ils soûpirent aprés la nuit."
+            ]
+          ],
+          "target": [
+            [
+              "P044",
+              1411,
+              1680,
+              "his Inhabitants must see the Sun as a very great flaming Brasier, very near their Heads, which, to their Apprehension, moves with wonderful Rapidity; this makes them so earnestly wish for the coming Night, which, no doubt, must be much more grateful to 'em than the Day"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 52,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P095",
+              416,
+              552,
+              "Je voudrois que vous vissiez avec des Lunettes cette Fourmilliere d'Astres, & cette graine de Mondes (si ces expressions sont permises.)"
+            ]
+          ],
+          "target": [
+            [
+              "P067",
+              453,
+              522,
+              "I wish you cou'd see this Anthill or Stars, and these Seeds of Worlds"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/behn_LS": {
+      "sha256": "302f1cdb4d355e026674e5091a87d5804134a7df78c6d3585f6f48c75674362b",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              465,
+              590,
+              "Ne vous y trompez pas, Madame, repris-je. Ce n'est pas la vraye vie pastorale que de parler des Planetes & des Etoiles Fixes."
+            ]
+          ],
+          "target": [
+            [
+              "P011",
+              531,
+              637,
+              "Do not deceive your self, Madam, said I; 'tis not a true Pastoral Life, to talk of Planets and fix'd Stars"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 2,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P034",
+              715,
+              842,
+              "Voicy de quoy il s'agit. Roland, Neveu de Charlemagne, estoit devenu fou, parce que la belle Angelique luy avoit préferé Medor."
+            ]
+          ],
+          "target": [
+            [
+              "P025",
+              758,
+              780,
+              "See what he treats of."
+            ],
+            [
+              "P026",
+              0,
+              96,
+              "Orlando Nephew to Charlemain, became mad, because the fair Angelica had proffer'd Medora to him;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 5,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P035",
+              2283,
+              3027,
+              "Ensuite l'Arioste, selon sa loüable coûtume de dire tout ce qu'il luy plaist, apostrophe sa Maistresse, & luy dit en de fort beaux Vers: Qui montera aux Cieux, ma Belle, pour en rapporter l'esprit que vos charmes m'ont fait perdre? Je ne me plaindrois pas de cette perte-la, pourveu qu'elle n'allast pas plus loin, mais s'il faut que la chose continuë comme elle a commencé, je n'ay qu'à m'attendre à devenir tel que j'ay décrit Roland. Je ne croy pourtant pas que pour ravoir mon esprit, il soit besoin que j'aille par les airs jusque dans la Lune, mon esprit ne loge pas si haut, il va errant sur vos yeux, sur vostre bouche, & si vous voulez bien que je m'en resaisisse, permettez que je le recueille avec mes lèvres. Cela n'est-il pas joly?"
+            ]
+          ],
+          "target": [
+            [
+              "P026",
+              3201,
+              3349,
+              "But here Ariosto according to the laudable Custom of speaking what he pleas'd, addressing himself to his Mistriss, speaks to her thus in good Verse."
+            ],
+            [
+              "P027",
+              0,
+              612,
+              "That I ought to cause one to mount the Heavens, my fair one, to make me recover the Senses your Charms have made me lose, yet I will not complain of this Loss, provided it does not go too far, but if there be a Necessity that your Cruelties must continue, as they have begun, I have no more to do but to expect just such a Fate as Orlando's; however I do not believe, that to recover my Senses 'tis requisite I go through the Air to the Moon; my Soul does not lodge so high; it wanders about your fair Eyes, and Mouth; and if you will be pleas'd to give me leave to take it, permit me to recover it with my Lips."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 34,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P065",
+              504,
+              931,
+              "c'est-là le Tourbillon particulier de la Planete & elle le pousse aussi loin que la force de son mouvement se peut étendre. S'il faut qu'il tombe dans ce petit Tourbillon quelque Planete moindre que celle qui y domine, la voilà emportée par la grande, & forcée indispensablement à tourner autour d'elle, & le tout ensemble, la grande Planete, la petite, & le Tourbillon qui les renferme, n'en tourne pas moins autour du Soleil."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              3010,
+              3450,
+              "and this is call'd the particular Whirling, or Tourbillion of a Planet, which extends as far as the Sphere of its Activity can reach; and if it falls so out, that any lesser Planet than that which governs the Tourbillion comes in its way, 'tis carry'd with it, and indispensably forc'd round it; but yet that does not hinder both the greater Planet, and the lesser, with their Whirlings, to turn round with the great Tourbillion of the Sun."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/behn_NCE": {
+      "sha256": "2644483517d0cf88eb939305a5c72bbbd0fe9fffd0a2dab7a47551a981c8f52b",
+      "pairs": [
+        {
+          "chunk": 52,
+          "index": 1,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P095",
+              590,
+              604,
+              "Isles Maldives"
+            ]
+          ],
+          "target": [
+            [
+              "P067",
+              543,
+              560,
+              "Maldevia- Islands"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        }
+      ]
+    },
+    "claude/behn_UP": {
+      "sha256": "5384839563d33c34ee6fee983a90246d0dd4c78d5fb00d6a0377328cb01e533c",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              3321,
+              3366,
+              "L'embaras de tous ces Cercles estoit si grand"
+            ]
+          ],
+          "target": [
+            [
+              "P011",
+              3399,
+              3442,
+              "the Confusion of these Circles was so great"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "case"
+        },
+        {
+          "chunk": 8,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P015",
+              1643,
+              1695,
+              "& toute la Coque de Ver à Soye tourne en mesme temps"
+            ]
+          ],
+          "target": [
+            [
+              "P015",
+              1690,
+              1736,
+              "that is carried round at the same time with it"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P053",
+              287,
+              393,
+              "Je me represente comme je puis des Caracteres & des Coûtumes extraordinaire pour les Habitans des Planetes"
+            ]
+          ],
+          "target": [
+            [
+              "P039",
+              234,
+              337,
+              "I am representing to my own Mind odd Characters and Customs for these Inhabitants of the other Planets."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P089",
+              1154,
+              1259,
+              "Je pretends bien que ma paresse profite de mes nouvelles lumieres, & quand on me reprochera mon indolence"
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              3390,
+              3588,
+              "And for my Part, I see the Earth so dreadfully little, that hereafter I shall scorn to be concern'd for any part of it. And I admire why Mankind are so very fond of Power , so earnest after Grandure"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 51,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P094",
+              151,
+              167,
+              "un nombre infiny"
+            ]
+          ],
+          "target": [
+            [
+              "P066",
+              150,
+              171,
+              "an uncountable number"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/glanvill_IIM": {
+      "sha256": "ba741a8877e73e0cc4cd55b46387cc94a3a32a2d08128114c79dbc3ed6cb319e",
+      "pairs": [
+        {
+          "chunk": 4,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              391,
+              428,
+              "nous y menons quasi une vie pastorale"
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              262,
+              322,
+              "we are now in the Countrey, and lead a kind of Pastoral life"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P043",
+              0,
+              85,
+              "Oh, que j'aurois d'envie, s'écria la Marquise,  qu'il arrivast quelque grand naufrage"
+            ]
+          ],
+          "target": [
+            [
+              "P033",
+              0,
+              95,
+              "I should rejoyce at a Wreck, said the Countess, as much as my Neighbours on the Coast of Sussex"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 30,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P048",
+              71,
+              164,
+              "je trouve qu'on est assez bien recompensé dans la Lune , de n'avoir ny Aurore ny Arc-en- ciel"
+            ]
+          ],
+          "target": [
+            [
+              "P037",
+              0,
+              358,
+              "I doubt not, said the Countess, but there are those in the Moon as good at Simily as the greatest Beau in Covent-Garden; and had they neither Sun nor Stars, Pearls nor Rubies, Roses nor Lillies, yet could say as many fine things to a Visor-Mask, as the pertest Wit at the Puppet Show; and they are well enough recompenc'd for the loss of our Dawn and Rainbow"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              0,
+              153,
+              "Vous m'affligez, dit la Marquise. Je voy bien que la Terre n'est pas pour Vénus l'Etoile du Berger, & la Mere des Amours, comme Vénus l'est pour la Terre"
+            ]
+          ],
+          "target": [
+            [
+              "P046",
+              0,
+              183,
+              "I see then, says the Countess, that the Earth is not to Venus, what Venus is to the Earth; I mean, that the Earth is too bigg to be the Mother of Love, or the Shepherd's Star to Venus"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 46,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P070",
+              30,
+              41,
+              "la Marquise"
+            ]
+          ],
+          "target": [
+            [
+              "P056",
+              11,
+              23,
+              "the Countess"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 54,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P083",
+              710,
+              733,
+              "jeune & belle Françoise"
+            ]
+          ],
+          "target": [
+            [
+              "P064",
+              697,
+              713,
+              "an English Woman"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 54,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P083",
+              745,
+              769,
+              "jeune &  belle Italienne"
+            ]
+          ],
+          "target": [
+            [
+              "P064",
+              744,
+              769,
+              "a Spaniard, or an Italian"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/glanvill_RW": {
+      "sha256": "66872fc4b81170ee55f186ed1cc999fbec07bd50f9dde8738d43be12dd81038b",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P009",
+              2515,
+              2697,
+              "que le Soleil, & tous les autres Astres qui sont de tres-grands Corps, fissent tous les jours en vingt-quatre heures autour de la Terre un tour immense, & un nombre infini de lieües?"
+            ]
+          ],
+          "target": [
+            [
+              "P007",
+              1978,
+              2215,
+              "that the Sun and all the Stars, which are vast great Bodies, should in twenty four hours travel such an infinity of Miles, and make so prodigious a Tour as they needs must, if the Earth did not turn round it self every twenty four hours?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 11,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P024",
+              1043,
+              1148,
+              "nous ne nous apercevons pas qu'elle est lumineuse, faute de nous pouvoir mettre à quelque distance d'elle"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2955,
+              3026,
+              "do not discover her to be a Body of Light, for want of the due distance"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 37,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P057",
+              297,
+              309,
+              "des Tournois"
+            ]
+          ],
+          "target": [
+            [
+              "P047",
+              297,
+              337,
+              "Turnaments in honour of their Mistresses"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 44,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P066",
+              1604,
+              1735,
+              "Representez-vous que la Matiere Celeste qui remplit ce grand Tourbillon, à differentes couches qui s'envelopent les unes les autres"
+            ]
+          ],
+          "target": [
+            [
+              "P054",
+              1311,
+              1494,
+              "Fancy then that the Celestial Matter which fills this great Vortex, hath several resting places, one by another, whose weight are different, like that of Oyl, Water, and other Liquors"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 67,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P097",
+              2620,
+              2661,
+              "comme un Ballon  qui s'enfle de soy-mesme"
+            ]
+          ],
+          "target": [
+            [
+              "P077",
+              2575,
+              2675,
+              "like a Foot-ball, made of a Bladder , cover'd with Leather, which sometimes swells of its own accord"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 69,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P100",
+              1195,
+              1262,
+              "Nos Ennemis nous reprochent sans cesse inutilité de ce grand espace"
+            ]
+          ],
+          "target": [
+            [
+              "P079",
+              1421,
+              1489,
+              "Our Adversaries often ask us, to what purpose this void space serves"
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 73,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P104",
+              3779,
+              3819,
+              "Vous me faites trembler, dit la Marquise"
+            ]
+          ],
+          "target": [
+            [
+              "P083",
+              3593,
+              3634,
+              "You make me tremble, reply'd the Countess"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/glanvill_UP": {
+      "sha256": "225a11257a6522e74922201a340c0233defa456862edc6d766ee44dd50fee3e9",
+      "pairs": [
+        {
+          "chunk": 53,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P082",
+              719,
+              761,
+              "on y voit tous les autres Mondes en abregé"
+            ]
+          ],
+          "target": [
+            [
+              "P063",
+              698,
+              740,
+              "we see the other Worlds in Epitome at home"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/knight_IIM": {
+      "sha256": "9aa2f1ea8b336fc40b3b91de1f54f09a486c0310b221b544bc96edc33f988a86",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              382,
+              546,
+              "il faloit prendre les choses de bien loin, pour luy prouver que la Terre pouvoit estre une Planete; & les Planetes autant de Terres, & toutes les Etoiles des Mondes"
+            ]
+          ],
+          "target": [
+            [
+              "P003",
+              351,
+              462,
+              "it was requisite to go far about to make her apprehend that the Earth might be a Planet, and every Star a World"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 18,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P026",
+              2475,
+              2526,
+              "Ensuite la Lune qui avance sur son Cercle d'un mois"
+            ]
+          ],
+          "target": [
+            [
+              "P021",
+              2211,
+              2267,
+              "Afterward the Moon, which advances in her monthly Circle"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/knight_NCE": {
+      "sha256": "29c207bb386f58673f82ad6fb764cdc8967a2c4c227c1cf9489caee293191dd7",
+      "pairs": [
+        {
+          "chunk": 22,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P030",
+              265,
+              277,
+              "nostre Terre"
+            ]
+          ],
+          "target": [
+            [
+              "P025",
+              277,
+              286,
+              "our Earth"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/knight_RW": {
+      "sha256": "6e2998a4ed83de48fceaf2749a0699b97adad5caeeb032f19b8186dc6b0a70d0",
+      "pairs": [
+        {
+          "chunk": 54,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P063",
+              1233,
+              1259,
+              "quatre Lunes ou Satellites"
+            ]
+          ],
+          "target": [
+            [
+              "P059",
+              1174,
+              1197,
+              "four Moons or Satellits"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 87,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P100",
+              829,
+              842,
+              "est le nostre"
+            ]
+          ],
+          "target": [
+            [
+              "P098",
+              645,
+              655,
+              "to be ours"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/knight_SC": {
+      "sha256": "9ef55a73cd676c8589cfa0b2ed46ee0227528a69fb09c4926d4fb74134f5b346",
+      "pairs": [
+        {
+          "chunk": 4,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              2482,
+              2585,
+              "Mais je ne sçay pas, interrompit la Marquise, pourquoy vous n'approuvez pas cet ordre-là dans l'Univers"
+            ]
+          ],
+          "target": [
+            [
+              "P005",
+              2208,
+              2319,
+              "But I know not, said the Marchioness, interrupting me, why you should not approve of that Order of the Universe"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "claude/knight_UP": {
+      "sha256": "977b27adb0ef89ea36b15552ebed188364515f1998e1c1d98daf792ecaf94ece",
+      "pairs": [
+        {
+          "chunk": 6,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P009",
+              876,
+              925,
+              "elle tourne sur elle-mesme en vingt-quatre heures"
+            ]
+          ],
+          "target": [
+            [
+              "P007",
+              804,
+              853,
+              "she turns about her self in four and twenty hours"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P044",
+              1545,
+              1718,
+              "Si cela est, les rayons du Soleil & des Etoiles ne peuvent passer au travers de l'Air sans se teindre un peu de sa couleur, & prendre autant de celle qui leur est naturelle."
+            ]
+          ],
+          "target": [
+            [
+              "P040",
+              1410,
+              1565,
+              "If that be so, the Rays of the Sun and Stars cannot pass through the Air. without receiving a little tincture of that colour, and losing some of their own;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 60,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P071",
+              0,
+              180,
+              "Je voudrais donc, reprit-elle, que les Habitans des quatre Lunes de Jupiter , fussont donc toûjours cette monstrueuse Planete suspédüe sur leurs testes à une distance assez petite."
+            ]
+          ],
+          "target": [
+            [
+              "P065",
+              319,
+              1364,
+              "I would then, says she, have it, that the Inhabitants of the four Moons of Iupiter, should be Colonies drawn from him, and that they should receive from him, if possible, their Laws and Customs, and consequently should render him some sort of Homage, and never look upon the great Planet without Respect. And must it not be likewise, said I, that the four Moons should from time to time send their Deputies to Iupiter, to make their Oath of Fidelity? for my part, I assure you that the little Superiority we have over the people of our Moon, makes me doubt whether Iupiter has much over the Inhabitants of his, and I believe the advantage he can most reasonably pretend to, is to frighten them; for example, in that which is nearest to him, he appears to them three hundred and sixty times bigger than our Moon appears to us; for he is so much bigger than she is: he is, I believe, nearer to them than she is to us, which still increases the bigness. They have then that monstrous Planet daily hanging over their heads at a very little distance,"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/behn_IIM": {
+      "sha256": "357646af9bb3484656c0e73e64b8cc80fbd0731818df2850bcd86ab05d36df73",
+      "pairs": [
+        {
+          "chunk": 39,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P074",
+              346,
+              372,
+              "demandent l'une de l'autre"
+            ]
+          ],
+          "target": [
+            [
+              "P054",
+              413,
+              441,
+              "ask at one and the same time"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P086",
+              1128,
+              1210,
+              "Les voila donc lumineuses par elles-mêmes, & toutes, en un mot, autant de Soleils."
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              906,
+              1017,
+              "reflect this borrow'd Light upon us at the same distance, which Is every fixt Star the Center of a Tourbillion;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/behn_LS": {
+      "sha256": "e5373c1572e1e18cfa13b1e3bddfd5b6e32ca5d2989793b7536685dfa10c46eb",
+      "pairs": [
+        {
+          "chunk": 8,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P015",
+              296,
+              332,
+              "ceux qui s'embarrassent de Politique"
+            ]
+          ],
+          "target": [
+            [
+              "P015",
+              283,
+              298,
+              "the Polititians"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 23,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P047",
+              2028,
+              2065,
+              "Quelle source de comparaisons perduë!"
+            ]
+          ],
+          "target": [
+            [
+              "P035",
+              2302,
+              2393,
+              "To what then can the Lovers in the Moon compare their Mistresses, without these two things?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              692,
+              933,
+              "Elles sont tantost en grande quantité, tantost en petit nombre; tantost elles disparoissent toutes, quelquefois elles se mettent plusieurs ensemble, quelquefois elles se separent, quelquefois elles sont plus claires, quelquefois plus noires."
+            ]
+          ],
+          "target": [
+            [
+              "P047",
+              790,
+              970,
+              "for sometimes they appear in great Quantities, sometimes in less, and at other times they dis-appear; sometimes they join in one, and other times they are dispers'd and dissipated;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 34,
+          "index": 4,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P064",
+              247,
+              331,
+              "il est beau de sçavoir ce que c'est que les Tourbillons. Achevez de me rendre folle,"
+            ],
+            [
+              "P064",
+              404,
+              461,
+              "laissons parler le monde, & donnons-nous aux Tourbillons."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              1024,
+              1104,
+              "I long to know what these Tourbillions are; make haste therefore to satisfie me,"
+            ],
+            [
+              "P049",
+              1207,
+              1283,
+              "let the World talk what they please; but let me understand these Whirling's."
+            ]
+          ],
+          "source_method": "explicit ellipsis",
+          "target_method": "explicit ellipsis"
+        },
+        {
+          "chunk": 43,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P078",
+              853,
+              1046,
+              "Vous avez veu des Phosphores, de ces matieres liquides ou seches, qui en recevant la lumiere du Soleil, s'en imbibent, & s'en penetrent, & ensuite jettent un assez grand éclat dans l'obscurité."
+            ]
+          ],
+          "target": [
+            [
+              "P058",
+              937,
+              1075,
+              "You have seen several bodies , both liquid and dry, which draw in the Light of the Sun; and afterwards shine and cast a light in the dark."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 52,
+          "index": 11,
+          "reason": "overlap",
+          "source": [
+            [
+              "P095",
+              1890,
+              1940,
+              "accoûtumez comme ils sont à une clarté perpetuelle"
+            ]
+          ],
+          "target": [
+            [
+              "P067",
+              1806,
+              1833,
+              "accustom'd to perpetual Day"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 54,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P097",
+              1612,
+              1711,
+              "Ainsi nous pouvons voir beaucoup plus de Mondes que nostre Tourbillon n'a de faces pour en porter ."
+            ]
+          ],
+          "target": [
+            [
+              "P069",
+              1737,
+              1818,
+              "so that there may be more Worlds, than our Tourbillion has flat Sides to support:"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 57,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P100",
+              700,
+              881,
+              "& pour continuer leur mouvement circulaire, il faut necessairement qu'elles entrent dans un autre Tourbillon, que je suppose qui est le nostre, & qu'elles en coupent les extremitez."
+            ]
+          ],
+          "target": [
+            [
+              "P072",
+              735,
+              956,
+              "these Planets, which we call Comets,  are necessitated, for the Continuance of their Circular Motion, to come into another Tourbillion, which happens sometimes to be ours, making their passage through the Extremity of it:"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        }
+      ]
+    },
+    "gemini/behn_NCE": {
+      "sha256": "339380579d53784f3f6ce1d20654565382e10a16a1799c1be2cb9f7f2082d75e",
+      "pairs": [
+        {
+          "chunk": 31,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P060",
+              561,
+              593,
+              "au mal qu'il luy pourroit faire."
+            ]
+          ],
+          "target": [
+            [
+              "P045",
+              951,
+              1000,
+              "to his Disease which he gives to the Inhabitants."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/behn_RW": {
+      "sha256": "871b68cbaedb6786c5012b9dbaf8f2bd1ade895f92173377068dc48654c989ea",
+      "pairs": [
+        {
+          "chunk": 1,
+          "index": 18,
+          "reason": "overlap",
+          "source": [
+            [
+              "P002",
+              2435,
+              2548,
+              "de triste & de passionné. Il semble pendant la nuit que tout soit en repos. On s'imagine que les Etoiles marchent"
+            ]
+          ],
+          "target": [
+            [
+              "P005",
+              670,
+              988,
+              "thoughts very passionate and languishing, which the busier day diverts a thousand little ways (though one would think the Night should charm all things to repose) and though the day affords Solitudes, dark Recesses, Groves and Grottoes, equally obscure and silent as the Night it self; yet we fansy that the Stars move"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 2,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              548,
+              700,
+              "J'en revenois toûjours à luy dire qu'il auroit mieux valu s'entretenir de bagatelles,  comme toutes personnes raisonnable auroient fait en nostre place."
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              586,
+              803,
+              "and therefore I still endeavoured to perswade her that 'twas much better to pass the time in another manner of Conversation, which the most reasonable People in our Circumstances would do; but I pleaded to no Purpose,"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 3,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P004",
+              1603,
+              1624,
+              "elles le sont si bien"
+            ]
+          ],
+          "target": [
+            [
+              "P007",
+              1930,
+              1983,
+              "are so well hid both from our sight and understanding"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/behn_UP": {
+      "sha256": "a8d09c39d11947d91f0d93da520579424342160e980eca3c2d53181c3d7da2a0",
+      "pairs": [
+        {
+          "chunk": 1,
+          "index": 15,
+          "reason": "overlap",
+          "source": [
+            [
+              "P002",
+              2365,
+              2460,
+              "C'est apparemment, répondis-je, qu'il n'inspire point je ne sçay quoi de triste & de passionné."
+            ]
+          ],
+          "target": [
+            [
+              "P005",
+              592,
+              711,
+              "The silence and gloom of the Night, said I, inspires the restless Sigher with thoughts very passionate and languishing,"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 1,
+          "index": 19,
+          "reason": "overlap",
+          "source": [
+            [
+              "P002",
+              3345,
+              3433,
+              "Qu'appelez-vous tous ces Mondes, me dit-elle en me regardant, & en se tournant vers moy?"
+            ]
+          ],
+          "target": [
+            [
+              "P005",
+              1944,
+              2004,
+              "And looking earnestly upon me, asked me again, what I meant?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 10,
+          "reason": "overlap",
+          "source": [
+            [
+              "P011",
+              1022,
+              1052,
+              "ils doubleroient les Elephans."
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              1007,
+              1063,
+              "they wou'd quickly double the number of their Elephants."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 19,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              1050,
+              1090,
+              "longues aiguilles qui ont des Croissans,"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2048,
+              2106,
+              "long small-pointed Pyramids, and Half-moons on their tops;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 21,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              1141,
+              1182,
+              "de grands Païs qui n'ont que des Cabanes;"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2158,
+              2210,
+              "spacious Fields, without Towns, only Tents and Huts;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 22,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              1170,
+              1182,
+              "des Cabanes;"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2190,
+              2210,
+              "only Tents and Huts;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 27,
+          "reason": "overlap",
+          "source": [
+            [
+              "P013",
+              312,
+              361,
+              "& au bout de vingt-quatre heures nous y revenons."
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2588,
+              2655,
+              "and we return hither, in twenty four hours, to our own place again."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 29,
+          "index": 8,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              939,
+              955,
+              "plus de chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              1038,
+              1061,
+              "a more enlivening Heat."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 29,
+          "index": 12,
+          "reason": "overlap",
+          "source": [
+            [
+              "P057",
+              246,
+              310,
+              "inventant tous les jours des Festes, des Danses, & des Tournois."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              1327,
+              1412,
+              "and every Day inventing Feasts, Balls and Masquerades, to entertain their Mistresses."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              278,
+              312,
+              "se reservent le Ciel, & y dominent"
+            ]
+          ],
+          "target": [
+            [
+              "P047",
+              385,
+              418,
+              "to rule in the Moon and the Stars"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 8,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              1318,
+              1351,
+              "quels Corps étrangers ce sont là."
+            ]
+          ],
+          "target": [
+            [
+              "P047",
+              1267,
+              1317,
+              "what strange Bodies these Spots of the Sun must be"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 12,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              2101,
+              2118,
+              "au centre de tout"
+            ]
+          ],
+          "target": [
+            [
+              "P047",
+              2153,
+              2182,
+              "in the Centre of the Universe"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 35,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P067",
+              281,
+              370,
+              "Je suis bien-aise qu'il nous laisse dans nostre petit Tourbillon avec nostre Lune unique."
+            ]
+          ],
+          "target": [
+            [
+              "P050",
+              280,
+              369,
+              "I am satisfy'd that he will leave us at ease in our own little Whirling, or Tourbillion ;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 35,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P067",
+              281,
+              370,
+              "Je suis bien-aise qu'il nous laisse dans nostre petit Tourbillon avec nostre Lune unique."
+            ]
+          ],
+          "target": [
+            [
+              "P050",
+              280,
+              369,
+              "I am satisfy'd that he will leave us at ease in our own little Whirling, or Tourbillion ;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 35,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P067",
+              410,
+              453,
+              "& je ne luy envie point les quatre qu'il a."
+            ]
+          ],
+          "target": [
+            [
+              "P050",
+              391,
+              430,
+              "and do not envy Iupiter his four Moons."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 52,
+          "index": 12,
+          "reason": "overlap",
+          "source": [
+            [
+              "P095",
+              2231,
+              2247,
+              "nostre condition"
+            ]
+          ],
+          "target": [
+            [
+              "P067",
+              2185,
+              2202,
+              "our sad Condition"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 57,
+          "index": 9,
+          "reason": "overlap",
+          "source": [
+            [
+              "P100",
+              1323,
+              1396,
+              "c'est l'apartement des Planetes étrangeres qui entrent dans nostre Monde."
+            ]
+          ],
+          "target": [
+            [
+              "P073",
+              393,
+              493,
+              "and it is the Appartment, or Chambers of State, where we receive the Stranger Planetary Ambassadors."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 58,
+          "index": 3,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P103",
+              333,
+              406,
+              "mais toûjours on est seur qu'il ne s'agit que d'une espece d'illumination"
+            ]
+          ],
+          "target": [
+            [
+              "P074",
+              1260,
+              1275,
+              "or false  Light"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        }
+      ]
+    },
+    "gemini/glanvill_IIM": {
+      "sha256": "c86f1f3abae31f396d6ddd120f9f1a3ac1ed28f28be4112b77a760588e9ae18e",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              76,
+              172,
+              "Je luy fis du moins promettre pour la conservation de mon honneur qu'elle me garderoit le secret"
+            ]
+          ],
+          "target": [
+            [
+              "P004",
+              64,
+              121,
+              "I was forc'd to yield, and yet I knew not where to begin;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 2,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P004",
+              2075,
+              2127,
+              "C'est une certaine Vertu secrete qui enleve Phaëton."
+            ]
+          ],
+          "target": [
+            [
+              "P004",
+              2716,
+              2880,
+              "One tells you Phaeton is drawn up by a hidden Magnetick Vertue, no matter where it lies; and perhaps the grave Gentleman will take pet, if you ask him the Question."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 2,
+          "index": 10,
+          "reason": "overlap",
+          "source": [
+            [
+              "P004",
+              2309,
+              2421,
+              "L'autre, Phaëton n'estoit pas fait pour voler, mais il aime mieux voler que de laisser le haut du Theatre vuide;"
+            ]
+          ],
+          "target": [
+            [
+              "P004",
+              3171,
+              3236,
+              "his Mistresses Company, with an hundred such extravagant fancies,"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 5,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P010",
+              251,
+              343,
+              "un gros Navire monté de cent-cinquante pieces de Canon, chargé de plus de trois mille hommes"
+            ]
+          ],
+          "target": [
+            [
+              "P007",
+              2408,
+              2481,
+              "a first rate Ship, which carries near an hundred Guns, and a thousand Men"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 59,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P088",
+              1082,
+              1117,
+              "Rien n'est si beau à se representer"
+            ]
+          ],
+          "target": [
+            [
+              "P069",
+              878,
+              915,
+              "nothing can be so glorious, as to see"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/glanvill_LS": {
+      "sha256": "2deeec717e6d8499d03778615c0f28642993061c9ec19b8669ce530e64e43551",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P009",
+              2039,
+              2243,
+              "Il suffit que vous sçachiez que ce qu'il y a d'irregulier dans les Planetes ne vient que de la diverse maniere dont nostre mouvement nous les fait rencontrer, & qu'au fonds elles sont toutes tres-reglées."
+            ]
+          ],
+          "target": [
+            [
+              "P007",
+              1655,
+              1771,
+              "so that what seems irregular in the Planets, proceeds only from our motion, when in truth they are all very regular:"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P014",
+              957,
+              1029,
+              "horsmis ce qu'elles croyent qui appartient essentiellement à leurs Maris"
+            ]
+          ],
+          "target": [
+            [
+              "P008",
+              751,
+              798,
+              "except a little they reserve for their Husbands"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 13,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P027",
+              479,
+              579,
+              "Je ne voudrois pas qu'il me fust reproché de m'estre fait expliquer tout au long une chose si aisée."
+            ]
+          ],
+          "target": [
+            [
+              "P016",
+              279,
+              293,
+              "this is plain."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P031",
+              108,
+              327,
+              "L'ignorance est quelque chose de bien propre à estre generalement répanduë, & quoy que je ne fasse que deviner celle des Gens de la Lune, je n'en doute non plus que des Nouvelles les plus seures qui nous viennent de là."
+            ]
+          ],
+          "target": [
+            [
+              "P020",
+              79,
+              297,
+              "Is it not consistent with Ignorance to spread it self every where? 'Tis true, we can only guess at the Folly of the People in the Moon, but I no more doubt it, than I do the most authentick News that comes from thence."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 20,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P036",
+              547,
+              594,
+              "tant de Science sur des choses presque inutiles"
+            ]
+          ],
+          "target": [
+            [
+              "P027",
+              407,
+              437,
+              "So Learned in things of no use"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 20,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P036",
+              641,
+              670,
+              "tant d'ardeur pour la Liberté"
+            ]
+          ],
+          "target": [
+            [
+              "P027",
+              491,
+              518,
+              "So much concern for Liberty"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 30,
+          "index": 4,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P048",
+              597,
+              650,
+              "Vous me faites voir la Lune comme un séjour enchanté,"
+            ]
+          ],
+          "target": [
+            [
+              "P037",
+              727,
+              754,
+              "You are describing the Moon"
+            ],
+            [
+              "P037",
+              767,
+              792,
+              "like an enchanted Palace;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "explicit ellipsis"
+        },
+        {
+          "chunk": 45,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P067",
+              80,
+              236,
+              "Plust à Dieu qu'il y eust quelque chose de pareil qui les reglast parmi nous, & qui fixast les Gens dans les places qui leur sont naturellement convenables."
+            ]
+          ],
+          "target": [
+            [
+              "P055",
+              0,
+              114,
+              "Would to God, says the Countess, our World were as well regulated, and every one among us knew their proper Place."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/glanvill_NCE": {
+      "sha256": "23d4c88af331b4f98ba8234520eaa766b8da17e0e7b28d0fc98ab441bf39099c",
+      "pairs": [
+        {
+          "chunk": 21,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P037",
+              5032,
+              5134,
+              "Je ne consentiray point, dit-elle, qu'on vôle jamais, que d'une maniere à se rompre aussi-tost le cou."
+            ]
+          ],
+          "target": [
+            [
+              "P028",
+              4372,
+              4491,
+              "Were you to live a thousand Ages, said the Countess, I can never believe you will fly, but you must endanger your Neck."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P043",
+              0,
+              130,
+              "Oh, que j'aurois d'envie, s'écria la Marquise,  qu'il arrivast quelque grand naufrage  qui répandist icy bon nombre de ces Gens-là"
+            ]
+          ],
+          "target": [
+            [
+              "P033",
+              0,
+              95,
+              "I should rejoyce at a Wreck, said the Countess, as much as my Neighbours on the Coast of Sussex"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/glanvill_RW": {
+      "sha256": "8cf26525e884b7e522a5560193762243b20a7c5b92842912c7e4ffdc310c2c0f",
+      "pairs": [
+        {
+          "chunk": 10,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P021",
+              383,
+              419,
+              "du monde qui y demeura jusqu'au soir"
+            ]
+          ],
+          "target": [
+            [
+              "P012",
+              263,
+              330,
+              "some Neighbours to dine with her, but they went away in the Evening"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 11,
+          "index": 2,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P023",
+              29,
+              50,
+              "vous nous faites tort"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              881,
+              899,
+              "You are too severe"
+            ],
+            [
+              "P013",
+              911,
+              936,
+              "upon your Fellow-Citizens"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "explicit ellipsis"
+        },
+        {
+          "chunk": 30,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P048",
+              0,
+              50,
+              "Je n'aurois pas grand regret à ces comparaisons là"
+            ]
+          ],
+          "target": [
+            [
+              "P037",
+              0,
+              284,
+              "I doubt not, said the Countess, but there are those in the Moon as good at Simily as the greatest Beau in Covent-Garden; and had they neither Sun nor Stars, Pearls nor Rubies, Roses nor Lillies, yet could say as many fine things to a Visor-Mask, as the pertest Wit at the Puppet Show;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/glanvill_SC": {
+      "sha256": "645944e077124d0f79badd23f2936a34aaf5f12d73175b04b3b442ca2461a2a8",
+      "pairs": [
+        {
+          "chunk": 8,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P019",
+              1058,
+              1142,
+              "En effet la simplicité dont il est, vous persuade, & sa hardiesse vous fait plaisir."
+            ]
+          ],
+          "target": [
+            [
+              "P010",
+              729,
+              831,
+              "So we resolv'd to stick to Copernicus, whose opinion we thought most Uniform, Probable, and Diverting."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              741,
+              813,
+              "& leurs Conversations le plus communes valent les plus belles de Clesie."
+            ]
+          ],
+          "target": [
+            [
+              "P046",
+              875,
+              908,
+              "Be not so very severe, I reply'd,"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 55,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P084",
+              571,
+              604,
+              "& que vous vous borneriez à nous?"
+            ]
+          ],
+          "target": [
+            [
+              "P065",
+              399,
+              551,
+              "I wish, said I, that Philosophy was the pleasure you propose, that when you think of Vortex's, you would not forget an humble Servant of your Ladyships."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 55,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P084",
+              625,
+              700,
+              "mais faites que la Philosophie me fournisse toûjours des plaisirs nouveaux."
+            ]
+          ],
+          "target": [
+            [
+              "P065",
+              552,
+              629,
+              "I esteem it a pleasure, says she, while it diverts innocently, but no longer."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/glanvill_UP": {
+      "sha256": "36cce9342ed54259f5ba94e4edf2dd4c2fe7d9df172cd223142760a0e4c68aa3",
+      "pairs": [
+        {
+          "chunk": 51,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P079",
+              738,
+              833,
+              "Usons-en de mesme pour Mars, puis qu'il ne nous est point favorable, & ne parlons point de luy."
+            ]
+          ],
+          "target": [
+            [
+              "P061",
+              610,
+              693,
+              "We will do so by Mars, if you please, and say no more of him; but return to Saturn."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 51,
+          "index": 11,
+          "reason": "overlap",
+          "source": [
+            [
+              "P079",
+              1998,
+              2150,
+              "& si vous les mettiez dans nos Pays les plus froids, dans la Groënlande, ou dans la Laponie, vous les verriez suër à grosses gouttes & expirer de chaud."
+            ]
+          ],
+          "target": [
+            [
+              "P061",
+              1654,
+              1785,
+              "they say Greenland is a perfect Bagnio in comparison of that Planet, and that they would expire with heat in our coldest Countreys."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 64,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P094",
+              203,
+              359,
+              "& que dans une seule Constellation, où l'on en comptoit peut-estre douze ou quinze , il s'en trouve autant que l'on en voyoit  auparavant dans tout le Ciel?"
+            ]
+          ],
+          "target": [
+            [
+              "P074",
+              202,
+              346,
+              "In only one Constellation, where it may be, we count twelve or fifteen, there are as many to be found as usually appear in the whole Hemisphere."
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 70,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P101",
+              23,
+              201,
+              "Nous ne les laissons pas entrer jusque dans le cœur de nostre Tourbillon, & avec nos Planetes, nous les recevons comme le Grand Seigneur reçoit les Ambassadeurs qu'on luy envoye."
+            ]
+          ],
+          "target": [
+            [
+              "P080",
+              28,
+              195,
+              "we do not suffer them to come into the heart of our Vortex, among our own Planets, but we receive them as the Grand Signior doth the Embassadours that are sent to him;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 73,
+          "index": 33,
+          "reason": "overlap",
+          "source": [
+            [
+              "P104",
+              5317,
+              5357,
+              "Le raisonnement des Roses seroit-il bon?"
+            ]
+          ],
+          "target": [
+            [
+              "P083",
+              5140,
+              5190,
+              "Would not these Roses, Madam, talk very foolishly?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 73,
+          "index": 38,
+          "reason": "overlap",
+          "source": [
+            [
+              "P104",
+              6261,
+              6351,
+              "comme les Roses mêmes qui naissent & qui meurent dans un Jardin les unes aprés les autres;"
+            ]
+          ],
+          "target": [
+            [
+              "P083",
+              6029,
+              6093,
+              "like the Roses themselves, which blow one day, and die the next:"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 73,
+          "index": 41,
+          "reason": "overlap",
+          "source": [
+            [
+              "P104",
+              6476,
+              6516,
+              "Il n'est pas à craindre qu'elle perisse,"
+            ]
+          ],
+          "target": [
+            [
+              "P083",
+              6224,
+              6270,
+              "No species, Madam, said I, can totally perish;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 73,
+          "index": 48,
+          "reason": "overlap",
+          "source": [
+            [
+              "P104",
+              7331,
+              7442,
+              "N'auroit-elle le secret que de faire naistre & mourir des herbes ou des plantes par une revolution continuelle?"
+            ]
+          ],
+          "target": [
+            [
+              "P083",
+              7021,
+              7147,
+              "Can we think that wise Nature knows no more than the secret of making Herbs and Plants live and die by a continual revolution?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/knight_IIM": {
+      "sha256": "013fe9d9f232ecdbb8ceca31fb2a5bd74fc339a93a44196f494f50a0b257b79c",
+      "pairs": [
+        {
+          "chunk": 75,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P088",
+              450,
+              491,
+              "Cela me confond, me trouble, m'épouvante."
+            ]
+          ],
+          "target": [
+            [
+              "P081",
+              381,
+              425,
+              "This confounds, perplexes and astonishes me."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 80,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P093",
+              130,
+              143,
+              "des milliers?"
+            ]
+          ],
+          "target": [
+            [
+              "P088",
+              120,
+              131,
+              "a million ."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 89,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P102",
+              0,
+              35,
+              "A en juger par toutes ces choses-là"
+            ]
+          ],
+          "target": [
+            [
+              "P101",
+              0,
+              19,
+              "To speak my Opinion"
+            ],
+            [
+              "P101",
+              31,
+              52,
+              "upon the whole matter"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "explicit ellipsis"
+        }
+      ]
+    },
+    "gemini/knight_LS": {
+      "sha256": "3b74b7a985126b812eb6e0723b811e04159ea32bf919a6cb654450b77391c323",
+      "pairs": [
+        {
+          "chunk": 44,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P053",
+              716,
+              768,
+              "comment sont faits les Habitants de quelque Planete."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              671,
+              717,
+              "of the Shape of the Inhabitants of any Planet."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 52,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P061",
+              1447,
+              1513,
+              "que tout le Monde Philosophe n'avoit l'esprit remply d'autre chose"
+            ]
+          ],
+          "target": [
+            [
+              "P057",
+              1302,
+              1371,
+              "and all the Philosophick World busied their Brains about nothing else"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 57,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P066",
+              1545,
+              1574,
+              "qu'on y plonge d'autres corps"
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              1376,
+              1399,
+              "and put in other bodies"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 77,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P090",
+              879,
+              903,
+              "& puis encore davantage,"
+            ]
+          ],
+          "target": [
+            [
+              "P084",
+              260,
+              277,
+              "and then another,"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 83,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P096",
+              249,
+              308,
+              "pour s'embarrasser de cet attirail de Planetes subalternes."
+            ]
+          ],
+          "target": [
+            [
+              "P093",
+              220,
+              287,
+              "to incumber themselves with that attendance of subordinate Planets."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 84,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P097",
+              1436,
+              1457,
+              "vous remplit ce vuide"
+            ]
+          ],
+          "target": [
+            [
+              "P094",
+              1260,
+              1286,
+              "fills up those void spaces"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 84,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P097",
+              1549,
+              1611,
+              "& ne laissent pas d'estre un ou deux, ou mille Mondes de plus."
+            ]
+          ],
+          "target": [
+            [
+              "P094",
+              1379,
+              1444,
+              "and are only an addition of one or two or a thousand Worlds more;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gemini/knight_RW": {
+      "sha256": "75e82680e216a72da3751e672481fd0eb8851ffb9c3800e57c005f9af57aaf4b",
+      "pairs": [
+        {
+          "chunk": 80,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P093",
+              130,
+              143,
+              "des milliers?"
+            ]
+          ],
+          "target": [
+            [
+              "P088",
+              120,
+              131,
+              "a million ."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        }
+      ]
+    },
+    "gemini/knight_UP": {
+      "sha256": "295ebd79a3d3db4e335a5a0836f678ba486eb3d4618a2c504f2fb71b0921c718",
+      "pairs": [
+        {
+          "chunk": 1,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P002",
+              3587,
+              3731,
+              "Helas, repliquay-je, je suis bien fâché qu'il faille vous l'avoüer; je me suis mis dans la teste que chaque Etoile pourroit bien estre un Monde."
+            ]
+          ],
+          "target": [
+            [
+              "P002",
+              3311,
+              3454,
+              "Faith, said I, I find my self necessitated to acknowledge it to you, and 'tis this; I have had a fancy that every Star may possibly be a World."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 2,
+          "index": 11,
+          "reason": "overlap",
+          "source": [
+            [
+              "P005",
+              167,
+              186,
+              "un faux Merveilleux"
+            ]
+          ],
+          "target": [
+            [
+              "P003",
+              4488,
+              4510,
+              "a false kind of Wonder"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 4,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              3906,
+              4021,
+              "Apparemment ils regardoient aussi celle de deux ou trois Cieux superflus qu'on avoit mis au-delà des Etoiles Fixes."
+            ]
+          ],
+          "target": [
+            [
+              "P005",
+              3454,
+              3578,
+              "and 'tis most certain, he meant the same likewise of those three superfluous Heavens that are plac'd beyond the fixed Stars."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 10,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P014",
+              940,
+              956,
+              "au premier venu,"
+            ]
+          ],
+          "target": [
+            [
+              "P011",
+              816,
+              831,
+              "at first sight?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 27,
+          "index": 13,
+          "reason": "overlap",
+          "source": [
+            [
+              "P035",
+              4403,
+              4464,
+              "assurément ce ne seroient plus des Hommes qu'on y trouveroit."
+            ]
+          ],
+          "target": [
+            [
+              "P030",
+              4184,
+              4215,
+              "would not find them Men at all."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 39,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P048",
+              707,
+              793,
+              "d'avoir toûjours sur la teste, un Soleil ardent dont aucun nüage ne modere la chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              2503,
+              2588,
+              "to have daily a scorching Sun over a mans head, and not a Cloud to moderate the Heat,"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 39,
+          "index": 8,
+          "reason": "overlap",
+          "source": [
+            [
+              "P048",
+              707,
+              793,
+              "d'avoir toûjours sur la teste, un Soleil ardent dont aucun nüage ne modere la chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              2503,
+              2588,
+              "to have daily a scorching Sun over a mans head, and not a Cloud to moderate the Heat,"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 39,
+          "index": 12,
+          "reason": "overlap",
+          "source": [
+            [
+              "P048",
+              1610,
+              1761,
+              "Vous vous mocquez de cette vision, j'y consens de tout mon cœr; cependant, à vous parler tres serieusement, vous pourriez vous tromper plûtost que moy."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              3286,
+              3427,
+              "You laugh now at this Vision, and I heartily agree you should, but in the mean time to tell you seriously, you may be deceived sooner than I."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 39,
+          "index": 13,
+          "reason": "overlap",
+          "source": [
+            [
+              "P048",
+              1610,
+              1761,
+              "Vous vous mocquez de cette vision, j'y consens de tout mon cœr; cependant, à vous parler tres serieusement, vous pourriez vous tromper plûtost que moy."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              3286,
+              3427,
+              "You laugh now at this Vision, and I heartily agree you should, but in the mean time to tell you seriously, you may be deceived sooner than I."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 44,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P053",
+              0,
+              26,
+              "Etes-vous contente, Madame"
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              51,
+              73,
+              "are you now satisfied?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              898,
+              955,
+              "& elle en reçoit une lumiere plus vive & plus de chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P052",
+              859,
+              913,
+              "and she receives from him a Light more lively and hot."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 53,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              1762,
+              1816,
+              "causée par quelque chose qui arrive dans les Lunettes."
+            ]
+          ],
+          "target": [
+            [
+              "P058",
+              1597,
+              1638,
+              "caus'd by some accident in the Telescope."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 64,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P075",
+              384,
+              424,
+              "qui ont voulu soûtenir que nous estions."
+            ]
+          ],
+          "target": [
+            [
+              "P069",
+              406,
+              449,
+              "for holding that we have a Being in Nature."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 82,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P095",
+              23,
+              37,
+              "s'écria-t-elle"
+            ]
+          ],
+          "target": [
+            [
+              "P090",
+              4,
+              25,
+              "cry'd the Marchioness"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/behn_IIM": {
+      "sha256": "bee8381008a5f562ebc23688a1dc0883622f6f0c1b8e451ff5fcff1cf8c34e3c",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 13,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              6264,
+              6488,
+              "Nous mettons l'épargne dans le dessein qu'a eu la Nature, & la magnificence dans l'execution. Nous luy donnons un petit dessein, qu'elle execute avec dix fois plus de dépense qu'il ne faudroit, cela est tout-à-fait ridicule."
+            ]
+          ],
+          "target": [
+            [
+              "P011",
+              6325,
+              6494,
+              "We put Oeconomy in the Design, and Magnificence in the Execution: We give her a little Design, which we make her perform with ten times a greater Charge than is needful."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 8,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P035",
+              2308,
+              3003,
+              "sa loüable coûtume de dire tout ce qu'il luy plaist, apostrophe sa Maistresse, & luy dit en de fort beaux Vers: Qui montera aux Cieux, ma Belle, pour en rapporter l'esprit que vos charmes m'ont fait perdre? Je ne me plaindrois pas de cette perte-la, pourveu qu'elle n'allast pas plus loin, mais s'il faut que la chose continuë comme elle a commencé, je n'ay qu'à m'attendre à devenir tel que j'ay décrit Roland. Je ne croy pourtant pas que pour ravoir mon esprit, il soit besoin que j'aille par les airs jusque dans la Lune, mon esprit ne loge pas si haut, il va errant sur vos yeux, sur vostre bouche, & si vous voulez bien que je m'en resaisisse, permettez que je le recueille avec mes lèvres."
+            ]
+          ],
+          "target": [
+            [
+              "P026",
+              3201,
+              3349,
+              "But here Ariosto according to the laudable Custom of speaking what he pleas'd, addressing himself to his Mistriss, speaks to her thus in good Verse."
+            ],
+            [
+              "P027",
+              0,
+              612,
+              "That I ought to cause one to mount the Heavens, my fair one, to make me recover the Senses your Charms have made me lose, yet I will not complain of this Loss, provided it does not go too far, but if there be a Necessity that your Cruelties must continue, as they have begun, I have no more to do but to expect just such a Fate as Orlando's; however I do not believe, that to recover my Senses 'tis requisite I go through the Air to the Moon; my Soul does not lodge so high; it wanders about your fair Eyes, and Mouth; and if you will be pleas'd to give me leave to take it, permit me to recover it with my Lips."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 14,
+          "reason": "overlap",
+          "source": [
+            [
+              "P036",
+              1725,
+              1886,
+              "Vous voyez que de la Pouppe à la Proüe il n'y a aucune communication, & qu'à un bout du Navire on ne sçait point quelles Gens sont à l'autre, ny ce qu'ils y font"
+            ]
+          ],
+          "target": [
+            [
+              "P029",
+              2565,
+              2685,
+              "and that those at the one end of the Ship do not know what kind of People they are on the other, nor what they are doing"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P068",
+              2400,
+              2541,
+              "les Eclipses s'estant renduës si familieres en ce Monde-là, elles y sont un sujet de divertissement, & non pas de frayeur, comme en celuy-ci."
+            ]
+          ],
+          "target": [
+            [
+              "P051",
+              2470,
+              2612,
+              "since Eclipses are so familiar to that World, they must certainly be a Divertissement to them, whereas they fight the Inhabitants of our Earth"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P086",
+              1128,
+              1210,
+              "Les voila donc lumineuses par elles-mêmes, & toutes, en un mot, autant de Soleils."
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              970,
+              1055,
+              "Is every fixt Star the Center of a Tourbillion; and it may be full as big as our Sun?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 58,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P101",
+              118,
+              489,
+              "nous les recevons comme le Grand Seigneur reçoit les Ambassadeurs qu'on luy envoye. Il ne leur fait pas l'honneur de les loger à Constantinople, mais seulement dans un Fauxbourg de la Ville. Nous avons encore cela de commun avec les Ottomans, repris-je, qu'ils reçoivent des Ambassadeurs sans en renvoyer, & que nous ne renvoyons point de nos Planetes aux Mondes voisins."
+            ]
+          ],
+          "target": [
+            [
+              "P074",
+              72,
+              484,
+              "for we do not permit 'em to come directly in the middle of our Tourbillion, but receive 'em as the Grand Seignior does his Foreign Ministers ; he does 'em not the Honour to lodge 'em in Constantinople, but sends 'em to the Suburbs. Madam, reply'd I, we agree with the Turks also in one thing more; that is (as they) so we receive Ambassadors, but send none; for none of our Planets ever go to visit other Worlds."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        }
+      ]
+    },
+    "gpt/behn_LS": {
+      "sha256": "4abfc5a10f1db6991df7ae4483f508725df57ceadb095df22a92a296edf5b7a4",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 11,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              3755,
+              4021,
+              "Les bons avis que ce Roy voulait donner, regardoient, sans doute, la suppression de tous ces Cercles, dont on avoit embarrassé les mouvemens celestes. Apparemment ils regardoient aussi celle de deux ou trois Cieux superflus qu'on avoit mis au-delà des Etoiles Fixes."
+            ]
+          ],
+          "target": [
+            [
+              "P011",
+              3793,
+              4051,
+              "The good Advice he would have given, was, no doubt, for surpassing these different Circles, which had so embarrass'd the Celestial Motions; and, it may be also, with regard to the two or three superfluous Spheres, which they had plac'd above the fixed Stars."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 14,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P029",
+              394,
+              474,
+              "je ne sçache rien au monde qui ne soit le monument de quelque sotise des hommes."
+            ]
+          ],
+          "target": [
+            [
+              "P022",
+              1772,
+              1842,
+              "for I know of nothing, that is not a Monument of the Folly of Mankind."
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 34,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P064",
+              585,
+              872,
+              "Ce qu'on appelle un Tourbillon, c'est un amas de matiere dont les parties sont détachées les unes des autres, & se meuvent toutes en un mesme sens; permis à elles d'avoir pendant ce temps-là quelques petites mouvemens particuliers, pourveu qu'elles suivent toûjours le mouvement general."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              1393,
+              1651,
+              "But to satisfie you, a Tourbillion is a heap of Matter, whose parts are disjoin'd one from another, yet moving round all one way; each little part being allow'd a particular Motion of its own, provided always they do not obstruct the general Circular Motion."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P087",
+              84,
+              448,
+              "M'allez-vous dire: Les Etoiles Fixes sont autant de Soleils, nostre Soleil est le centre d'un Tourbillon qui tourne autour de luy, pourquoy chaque Etoile Fixe ne sera-t-elle pas aussi le centre d'un Tourbillon qui aura un mouvement autour d'elle? Nostre Soleil a des Planetes qu'il éclaire, pourquoy chaque Etoile Fixe n'en aura-t-elle pas aussi qu'elle éclairera?"
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              970,
+              1055,
+              "Is every fixt Star the Center of a Tourbillion; and it may be full as big as our Sun?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/behn_NCE": {
+      "sha256": "1c33aea34bf1e0b2cd019104ea36e4e4ef7eae520b85eb0c36313d74dd2f63d0",
+      "pairs": [
+        {
+          "chunk": 8,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P015",
+              1097,
+              1234,
+              "l'air qui environne la Terre ne s'étend que jusqu'à une certaine hauteur, peut-estre jusqu'à 20 lieües, il nous suit, & tourne avec nous."
+            ]
+          ],
+          "target": [
+            [
+              "P015",
+              1107,
+              1238,
+              "the Air which encompasses the Earth extends it self to a certain heighth, it may be, about twenty Leagues, and turns round with us."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P034",
+              1572,
+              1651,
+              "ce qui m'auroit bien surpris aussi, des Nymphes qui chassoient dans ces Forests"
+            ]
+          ],
+          "target": [
+            [
+              "P026",
+              796,
+              887,
+              "and that which wou'd have surpriz'd me also) beautiful Nymphs that hunted in those Forests."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 13,
+          "reason": "overlap",
+          "source": [
+            [
+              "P037",
+              2889,
+              2979,
+              "Sont-ce des Dieux? Sont-ce les Enfans du Soleil? Car assurément ce ne sont pas des hommes."
+            ]
+          ],
+          "target": [
+            [
+              "P029",
+              5921,
+              5995,
+              "are they Gods or the Children of the Sun? for certainly, they are not Men."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/behn_RW": {
+      "sha256": "971c64d6dee23b07419a3a3ec598f214fc8b6efc3468d141b4e6dc4d46c1c7e9",
+      "pairs": [
+        {
+          "chunk": 3,
+          "index": 2,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P004",
+              2514,
+              3001,
+              "A la fin Descartes, & quelques autres Modernes sont venus, qui ont dit: Phaëton monte, parce qu'il est tiré par des cordes, & qu'un poids plus pesant que luy, descend. Ainsi on ne croit plus qu'un corps se remue, s'il n'est poussé par un autre corps; & en quelque façon tiré par des cordes; ne croit plus qu'il monte ou qu'il descende, si ce n'est par l'effet d'un contrepoids, ou d'un ressort; & qui verroit la Nature telle qu'elle est, ne verroit que le derriere du Theatre de l'Opera."
+            ]
+          ],
+          "target": [
+            [
+              "P008",
+              1009,
+              1146,
+              "would say- That Phaetons's flight upward is because he is hoisted by Ropes, and that while he ascends, a greater weight than he descends."
+            ],
+            [
+              "P009",
+              0,
+              385,
+              "And now men do not believe that any corporeal being moves it self, unless it be set on Motion, or pusht by another Body, or drawn by Ropes; nor that any heavy thing ascends or descends, without a counter-poise equal with it in weight to balance it; or that 'tis guided by Springs. And could we see Nature as it is, we should see nothing but the hinder part of the Theatre at the Opera."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 23,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P047",
+              719,
+              836,
+              "c'est une lumiere que régulierement nous ne devrions point avoir, & qu'elle nous donne par dessus ce qui nous est dû."
+            ]
+          ],
+          "target": [
+            [
+              "P035",
+              662,
+              806,
+              "so that Day-break and Twi-light are Favours of Nature which we enjoy by the by, or, as it were, by chance, they not having been destin'd for us;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 48,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P090",
+              442,
+              470,
+              "le centre & l'ame d'un Monde"
+            ]
+          ],
+          "target": [
+            [
+              "P063",
+              380,
+              412,
+              "the Soul and Center of the World"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 48,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P090",
+              1453,
+              1680,
+              "j'ay tiré que la Lune estoit habitée, parce qu'elle ressemble à la Terre, les autres Planetes, parce qu'elles ressemblent à la Lune. Je trouve que les Etoiles Fixes ressemblent à nostre Soleil, je leur attribuë tout ce qu'il a."
+            ]
+          ],
+          "target": [
+            [
+              "P063",
+              1434,
+              1778,
+              "From thence I have argu'd that the Moon is inhabited because it is like the Earth; that the other Planets are inhabited because they are like the Moon. I find that the fix'd Stars are like our Sun as to what I see; and therefore, I conclude they are Suns, and have Planets turning round about 'em; and every thing else we attribute to our Suns."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/behn_SC": {
+      "sha256": "7d2ccd6a16991bbcf1379ccc9f057ca6b6ae0cfe2cf84e62b06f238a8c849f77",
+      "pairs": [
+        {
+          "chunk": 6,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              848,
+              867,
+              "les autres bazannez"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              1878,
+              1888,
+              "some tawny"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              869,
+              889,
+              "les autres olivâtres"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              1890,
+              1915,
+              "others of an Olive-colour"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              951,
+              971,
+              "des Testes cheveluës"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              1950,
+              1979,
+              "there Hands cover'd with Wool"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              980,
+              996,
+              "des Testes rases"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              1981,
+              1999,
+              "there shav'd Heads"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              1006,
+              1027,
+              "des Villes à clochers"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2011,
+              2030,
+              "Towns with Steeples"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 6,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              1037,
+              1089,
+              "des Villes à longues aiguilles qui ont des Croissans"
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              2032,
+              2105,
+              "some with their long small-pointed Pyramids, and Half-moons on their tops"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 22,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P046",
+              408,
+              579,
+              "Il me paroist qu'elle nous a mis aussi dans l'imagination certaines Lunettes, au travers desquelles on voit tout, & qui changent fort les objets à l'égard de chaque homme."
+            ]
+          ],
+          "target": [
+            [
+              "P034",
+              1413,
+              1580,
+              "And it seems to me, that Nature has given every one of us a Perspective-glass, or Tube, through which we behold Objects in a very different manner, one from the other."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 29,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              815,
+              955,
+              "Le climat est tres-favorable aux Amours. Venus est plus proche que nous du Soleil, & elle en reçoit une lumiere plus vive & plus de chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P043",
+              952,
+              1061,
+              "Venus being nearer the Sun than we, receives from its Influence a brighter Light, and a more enlivening Heat."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 34,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P063",
+              754,
+              1361,
+              "Nous retrouverons Mercure, Venus, la Terre, la Lune, toutes Planetes que nous avons visitées. Ensuite c'est Mars qui se presente. Mars n'a rien de curieux que je sçache, ses jours ne sont pas d'une heure entiere plus longs que les nostres; ses années valent deux de nos années. Il est plus petit que la Terre, il voit le Soleil un peu moins grand & moins vif que nous ne le voyons; enfin Mars ne vaut pas trop la peine qu'on s'y arreste. Mais la jolie chose que Jupiter avec ses quatre Lunes ou Satellites! Ce sont quatre petites Planetes qui tournent autour de luy, comme nostre Lune tourne autour de nous."
+            ]
+          ],
+          "target": [
+            [
+              "P048",
+              750,
+              851,
+              "In the Way, we shall find Mercury, Venus, the Earth, and the Moon; all which Planets we have visited."
+            ],
+            [
+              "P049",
+              0,
+              523,
+              "The next that presents it self to our Observation is Mars, who contains nothing rare or curious that I know of: His Days are not a full Hour longer than ours, but his Years are double the length of ours. Mars is less than the Earth, and his Inhabitants see the Sun neither so big, nor so bright as we do. In short, Mars is not worthy the pains of a longer Discourse; but 'tis very curious to observe Iupiter, and his four Moons, or Guards: they are four little Planets, which turn round Iupiter, as our Moon turns round us."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 57,
+          "index": 2,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P100",
+              983,
+              1396,
+              "Il est necessaire dans nostre Sistême, pour des raisons qui ne sont rien à nostre sujet present, que depuis Saturne jusqu'aux deux extremitez de nostre Tourbillon, il y ait un grand espace vide, & sans Planetes. Nos Ennemis nous reprochent sans cesse inutilité de ce grand espace. Qu'ils ne s'inquietent plus, nous en avons trouvé l'usage, c'est l'apartement des Planetes étrangeres qui entrent dans nostre Monde."
+            ]
+          ],
+          "target": [
+            [
+              "P073",
+              0,
+              493,
+              "'Tis very necessary for the Defence of our System (for Reasons that do not at all relate to our present Subject)  that there shou'd be a great vast space betwixt Saturn, and the Extremities of our Tourbillion, free from Planets. Our Adversaries do constantly reproach us with the unusefulness of this great Void; but let 'em not trouble their Heads with that, for we have found an Use for it; and it is the Appartment, or Chambers of State, where we receive the Stranger Planetary Ambassadors."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        }
+      ]
+    },
+    "gpt/behn_UP": {
+      "sha256": "e2d3bce7c95bc8f4de6034120cb08329c2b83107e036e733da176db714213d27",
+      "pairs": [
+        {
+          "chunk": 1,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P002",
+              275,
+              309,
+              "la chose m'y porte necessairement."
+            ]
+          ],
+          "target": [
+            [
+              "P002",
+              247,
+              298,
+              "the fineness of it leading me so necessarily to it."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 28,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P055",
+              286,
+              375,
+              "Bon, nous disent-ils, cela est tout fait comme des hommes, il n'y a pas là d'imagination."
+            ]
+          ],
+          "target": [
+            [
+              "P041",
+              232,
+              439,
+              "for they being ignorant of drawing, and designing, and pleasing themselves with their extravagant and grotesque Figures, tell us, our Pictures are nothing but Men and Women, and that there is no Fancy in 'em"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              1045,
+              1303,
+              "Il semble que le Soleil soit une matiere liquide, quelques-uns disent de l'Or fondu, qui boüillonne incessamment , & produit des impuretez, qui par la force de son mouvement sont rejettées sur sa surface. Elles s'y consument, & puis il s'en produit d'autres."
+            ]
+          ],
+          "target": [
+            [
+              "P047",
+              971,
+              1233,
+              "so that it shou'd seem, the Sun is a liquid Substance; some say, 'tis of melted Gold, which boils incessantly, and produces those Impurities; and by the force of its Motion, throws upon the Surface its Scum and Dross; and as those consume, new ones are produc'd."
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 45,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P082",
+              154,
+              281,
+              "cela ne viendroit-il point de ce que nostre Terre étant justement au milieu des autres Mondes, nous participons des extremitez?"
+            ]
+          ],
+          "target": [
+            [
+              "P060",
+              240,
+              389,
+              "Does not that proceed from our being situate in the middle, between these two Worlds, that we participate so of the Qualities of both these Extremes;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P087",
+              0,
+              549,
+              "Ne me trompay-je point, s'écria la Marquise, ou si je vois où vous me voulez mener? M'allez-vous dire: Les Etoiles Fixes sont autant de Soleils, nostre Soleil est le centre d'un Tourbillon qui tourne autour de luy, pourquoy chaque Etoile Fixe ne sera-t-elle pas aussi le centre d'un Tourbillon qui aura un mouvement autour d'elle? Nostre Soleil a des Planetes qu'il éclaire, pourquoy chaque Etoile Fixe n'en aura-t-elle pas aussi qu'elle éclairera? Je n'ay à vous répondre, luy dis-je, que ce que répondit Phedre à Enone, C'est toy qui l'as nommé. ."
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              1018,
+              1332,
+              "and it may be full as big as our Sun? Is it possible, that all this Immense space, wherein our Sun and Planets have their Revolution, is nothing but an inconsiderable part of the Universe? And that every fix'd Star must comprehend and govern an equal space with our Sun? This confounds, afflicts, and frightens me."
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P088",
+              0,
+              491,
+              "Mais, reprit-elle, voila l'Univers si grand que je m'y perds, je ne sçais plus où je suis, je ne suis plus rien. Quoy, tout sera divisé en Tourbillons jettez confusément les uns parmi les autres? Chaque Etoile sera le centre d'un Tourbillon peut-estre aussi grand que celuy où nous sommes? Tout cet espace immense qui comprend nostre Soleil & nos Planetes, ne sera qu'une petite parcelle de l'Univers? Autant d'espaces pareils que d'Etoiles Fixes? . Cela me confond, me trouble, m'épouvante."
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              1018,
+              1332,
+              "and it may be full as big as our Sun? Is it possible, that all this Immense space, wherein our Sun and Planets have their Revolution, is nothing but an inconsiderable part of the Universe? And that every fix'd Star must comprehend and govern an equal space with our Sun? This confounds, afflicts, and frightens me."
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 55,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P098",
+              57,
+              113,
+              "ces Balons qui s'enflent & se desenflent à chaque moment"
+            ]
+          ],
+          "target": [
+            [
+              "P070",
+              77,
+              124,
+              "the Balloons, which swell and fall every Moment"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 58,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P104",
+              4770,
+              5102,
+              "Si les Roses qui ne durent qu'un jour faisoient des Histoires, & se laissoient des Memoires les unes aux autres, les premieres auroient fait le portrait de leur Jardinier d'une certaine façon, & de plus de quinze mille áges de Rose, les autres qui l'auroient encore laissé à celles qui les devoyent suivre, n'y auroient rien changé."
+            ]
+          ],
+          "target": [
+            [
+              "P074",
+              7332,
+              7910,
+              "Suppose now, Madam, that the Roses, which last but for a Day, shou'd write Histories, and leave Memorials from one to another; the first wou'd have described the Picture of their Gardener of a certain manner; and after fifteen thousand Ages of Roses, the others that had follow'd 'em wou'd have alter'd nothing in that Description of the Gardener, but wou'd have said, We have always seen the same Gardener, since the Memory of Roses we have seen but him, he has always been as he is, he dies not as we do; nay, he changes not, and certainly will never be other than what he is:"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/glanvill_IIM": {
+      "sha256": "2f6526bf7e8083d726323e89e9efaad05435304f403c525696cfa6c1fef7af0b",
+      "pairs": [
+        {
+          "chunk": 4,
+          "index": 17,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              7637,
+              7799,
+              "Enfin de tout cet équipage celeste dont cette petite Terre se faisoit accompagner & environner, il ne luy est demeuré que la Lune qui tourne encore autour d'elle."
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              6210,
+              6373,
+              "and now stripp'd of all the heavenly Equipage with which she was so gloriously attended, she hath nothing left her but the Moon, which still turns round about her:"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 8,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P019",
+              990,
+              1142,
+              "qui est plus uniforme & plus riant, & n'a aucun mélange de préjugé. En effet la simplicité dont il est, vous persuade, & sa hardiesse vous fait plaisir."
+            ]
+          ],
+          "target": [
+            [
+              "P010",
+              768,
+              831,
+              "whose opinion we thought most Uniform, Probable, and Diverting."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 10,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P021",
+              673,
+              709,
+              "nous nous retrouvâmes libres le Soir"
+            ]
+          ],
+          "target": [
+            [
+              "P012",
+              340,
+              382,
+              "after Supper we walk'd again into the Park"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 13,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P027",
+              479,
+              579,
+              "Je ne voudrois pas qu'il me fust reproché de m'estre fait expliquer tout au long une chose si aisée."
+            ]
+          ],
+          "target": [
+            [
+              "P016",
+              279,
+              293,
+              "this is plain."
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 23,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P039",
+              276,
+              322,
+              "un lieu consacré à nos Conuersations sçavantes"
+            ]
+          ],
+          "target": [
+            [
+              "P030",
+              277,
+              338,
+              "the Park, which was now dedicated to our Learned Conversation"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 39,
+          "index": 0,
+          "reason": "overlap",
+          "source": [
+            [
+              "P059",
+              0,
+              159,
+              "Je ne suis pas si touchée, dit la Marquise, de cette perte-là que sont les Habitans de Mercure, que de l'incommodité qu'ils reçoivent de l'excés de la chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              0,
+              289,
+              "What signifies the loss of a few fix'd Stars, says the Countess? I pity 'em for the excessive heat they  endure; let us give 'em some relief, and send Mercury a few of the refreshing Showers they have sometimes four Months together in the hottest Countries during their greatest extremity."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 42,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P063",
+              1233,
+              1259,
+              "quatre Lunes ou Satellites"
+            ]
+          ],
+          "target": [
+            [
+              "P052",
+              1147,
+              1181,
+              "four Moons, or Yeomen of the Guard"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 45,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P068",
+              2460,
+              2541,
+              "elles y sont un sujet de divertissement, & non pas de frayeur, comme en celuy-ci."
+            ]
+          ],
+          "target": [
+            [
+              "P055",
+              2468,
+              2664,
+              "they are so accustom'd to this diversion in Jupiter, that the late Duke of B-m in his Rehersal, brought the dance of Eclipses from that Planet, as now most of our modish Dances come out of France."
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 52,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P081",
+              390,
+              431,
+              "Caton d'Utique trop badin & trop folâtre."
+            ]
+          ],
+          "target": [
+            [
+              "P062",
+              596,
+              600,
+              "Cato"
+            ],
+            [
+              "P062",
+              619,
+              655,
+              "they would think him a merry Andrew."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "explicit ellipsis"
+        }
+      ]
+    },
+    "gpt/glanvill_LS": {
+      "sha256": "ea7a38aae139869ead7c780b704a9520bf0ab1c48686b589730355d745b15eb4",
+      "pairs": [
+        {
+          "chunk": 1,
+          "index": 4,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P002",
+              3123,
+              4753,
+              "J'ay toûjours senty ce que vous me dites, reprit-elle, j'aime les Etoiles, & je me plaindrois volontiers du Soleil qui nous les efface. Ah! m'écriay-je, je ne peux luy pardonner de me faire perdre de veuë tous ces Mondes. Qu'appelez-vous tous ces Mondes, me dit-elle en me regardant, & en se tournant vers moy? Je vous demande pardon, répondis-je. Vous m'avez mis sur ma folie, & aussi-tost mon imagination s'est échapée. Quelle est donc cette folie, reprit-elle? Helas, repliquay-je, je suis bien fâché qu'il faille vous l'avoüer; je me suis mis dans la teste que chaque Etoile pourroit bien estre un Monde. Je ne jurerois pourtant pas que cela fust vray, mais je le tiens pour vray, parce qu'il me fait plaisir à croire. C'est une idée qui me réjoüit, & qui s'est placée dans mon esprit d'une maniere riante. Selon moy, il n'y a pas jusqu'aux Veritez à qui l'agrément ne soit necessaire. Et bien, reprit-elle, puis que vostre folie est si réjoüissante, donnez-la-moy, je croiray sur les Etoiles tout ce qu'il vous plaira, pourveu que j'y trouve du plaisir. Ah? Madame, répondis-je bien viste, ce n'est pas un plaisir comme celuy que vous auriez à une Comedie de Moliere; ç'en est un qui est je ne sçay où dans la raison, & qui ne fait rire que l'esprit. Quoy donc, reprit-elle, croyez-vous qu'on soit incapable des plaisirs qui ne sont que dans la raison? Je veux tout à l'heure vous faire voir le contraire, apprenez-moy vos Etoiles. Non, repliquay-je, il ne me sera point reproché que dans un Bois, à dix heures du soir, j'aye parlé de Philosophie à la plus aimable personne que je connoisse. Cherchez ailleurs des Philosophes"
+            ]
+          ],
+          "target": [
+            [
+              "P002",
+              1857,
+              2153,
+              "What you say is true, said she, I love the Stars, there is somewhat charming in them, and I could almost be angry with the Sun for effacing 'em. I can never pardon him, I cry'd, for keeping all those Worlds from my sight: What Worlds, said she, looking earnestly upon me, what Worlds do you mean?"
+            ],
+            [
+              "P003",
+              0,
+              972,
+              "I beg your Pardon, Madam, said I, you have put me upon my folly, and I begin to rave: what Folly, said she, I discover none? Alas, said I, I am asham'd, I must own it, I have had a strong Fancy every Star is a World. I will not swear it is true, but must think so, because it is so pleasant to believe it; 'Tis a fancy come into my head, and is very diverting. If your folly be so diverting, said the Countess, Pray make me sensible of it; provided the Pleasure be so great, I will believe of the Stars all you would have me. It is, said I, a diversion, Madam, I fear you will not relish, 'tis not like one of Moliere's Plays, 'tis a Pleasure rather of the fancy than of the Judgment. I hope, reply'd she, you do not think me incapable of it; teach me your Stars, I will shew you the contrary. No, no, I reply'd, it shall never be said I was talking Philosophy at ten of the Clock at Night, to the most amiable Creature in the World, find your Philosophers somewhere else."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 6,
+          "index": 10,
+          "reason": "overlap",
+          "source": [
+            [
+              "P015",
+              847,
+              957,
+              "Taisez-vous, interrompit-elle, je ne veux plus dire de folies, aussi bien il me vient une difficulté sérieuse."
+            ]
+          ],
+          "target": [
+            [
+              "P008",
+              1700,
+              1812,
+              "Hold your peace, said she, and no more of your Fooleries, I have a difficulty to clear, and you must be serious."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 13,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P027",
+              185,
+              478,
+              "Je vois en gennral que dans la Lune ils ont un mois à rebours du nostre, & je gage que quand nous avons pleine Lune, c'est que toute la moitié lumineuse de la Lune est tournée vers toute la moitié obscure de la Terre; qu'alors ils ne nous voyent point du tout, & qu'ils content Nouvelle Terre."
+            ]
+          ],
+          "target": [
+            [
+              "P016",
+              0,
+              293,
+              "I comprehend you very well, said the Countess, the People in the Moon have a Month quite contrary to us; when we have a full Moon, their half of the Moon which is light, is turn'd to our half of the Earth which is dark; they do not see us at all, and they have then a new Earth, this is plain."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 19,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P034",
+              1293,
+              2017,
+              "Comme Astolphe n'estoit pas grand Philosophe, il fut fort surpris de voir la Lune beaucoup plus grande qu'elle ne luy avoit paru de dessus la Terre. Il fut bien plus surpris encore de voir d'autres Fleuves, d'autres Lacs, d'autres Montagnes, d'autres Villes, d'autres Forests, & ce qui m'auroit bien surpris aussi, des Nymphes qui chassoient dans ces Forests. Mais ce qu'il vit de plus rare dans la Lune, c'estoit un Vallon où se trouvoit tout ce qui se perdoit sur la Terre, de quelque espece qu'il fust, & les Couronnes, & les Richesses, & la Renommée, & une infinité d'Esperances, & le temps qu'on donne au Jeu, & les Aumônes qu'on fait faire aprés sa mort, & les Vers qu'on presente aux Princes, & les Soûpirs des Amans."
+            ]
+          ],
+          "target": [
+            [
+              "P022",
+              1310,
+              1924,
+              "Astolfo being no great Philosopher, was surpriz'd to find the Moon so much bigger than it appear'd to him when he was upon the Earth; to see Rivers, Seas, Mountains, Cities, Forrests, nay, what would have surpriz'd me too, Nymphs hunting in those Forrests; but that which was most remarkable, was a Valley where you might find any thing that was lost in our World, of what nature soever; Crowns, Riches, Fame, and an infinity of Hopes, the time we spend in Play, and in searching for the Philosophers Stone, the Alms we give after our Death, the Verses we present to great Men and Princes, and the Sighs of Lovers."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 21,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P037",
+              695,
+              824,
+              "Je gage que je vais vous reduire à avoüer contre toute raison, qu'il pourra y avoir un jour du commerce entre la Terre & la Lune."
+            ]
+          ],
+          "target": [
+            [
+              "P028",
+              631,
+              825,
+              "I'll lay a wager I make you own (in spite of Reason) that one of these days there may be a Communication between the Earth and the Moon, and who knows what great Advantages we may procure by it?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P053",
+              104,
+              525,
+              "Vrayment, répondit-elle, il me semble que j'ay presentement moins de peine à attraper les differences de tous ces Mondes. Mon imagination travaille sur le plan que vous m'avez donné. Je me represente comme je puis des Caracteres & des Coûtumes extraordinaire pour les Habitans des Planetes, & je leur compose mesme des figures tout-à-fait bizarres. Je ne vous les pourrois pas décrire, mais je voy pourtant quelque chose."
+            ]
+          ],
+          "target": [
+            [
+              "P042",
+              146,
+              389,
+              "I already comprehend these several Worlds, and represent to my self their different Characters and Customs; some of 'em, I assure you, are very extraordinary; I see at this moment, a thousand different Figures, tho' I cannot well describe 'em."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 35,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P055",
+              376,
+              572,
+              "Il falut donc se resoudre à ignorer les figures des Habitans de toutes ces Planetes, & se contenter d'en deviner ce que nous pourrions, en continuant le Voyage des Mondes que nous avions commencé."
+            ]
+          ],
+          "target": [
+            [
+              "P045",
+              337,
+              429,
+              "so that continuing our Voyage to the other Worlds, we could only guess at their Inhabitants."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              371,
+              483,
+              "Ces noms ne peuvent convenir qu'à une petite Planete qui soit jolie, claire, brillante, & qui ait un air galant."
+            ]
+          ],
+          "target": [
+            [
+              "P046",
+              336,
+              443,
+              "for such names are only proper for a little brisk airy Planet, bright, and shining as the Goddess her self."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 39,
+          "index": 0,
+          "reason": "overlap",
+          "source": [
+            [
+              "P059",
+              0,
+              159,
+              "Je ne suis pas si touchée, dit la Marquise, de cette perte-là que sont les Habitans de Mercure, que de l'incommodité qu'ils reçoivent de l'excés de la chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              0,
+              289,
+              "What signifies the loss of a few fix'd Stars, says the Countess? I pity 'em for the excessive heat they  endure; let us give 'em some relief, and send Mercury a few of the refreshing Showers they have sometimes four Months together in the hottest Countries during their greatest extremity."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 47,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P072",
+              469,
+              581,
+              "Si la Terre est si petite à l'égard de Jupiter, Jupiter nous voit-il? Je crains que nous ne luy soyons inconnus."
+            ]
+          ],
+          "target": [
+            [
+              "P057",
+              98,
+              203,
+              "Pray tell me, if the Earth be so little in comparison of Jupiter, whether his Inhabitants do discover us?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 70,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P101",
+              202,
+              308,
+              "Il ne leur fait pas l'honneur de les loger à Constantinople, mais seulement dans un Fauxbourg de la Ville."
+            ]
+          ],
+          "target": [
+            [
+              "P080",
+              196,
+              324,
+              "he will not shew them so much respect as to let 'em Lodge in Constantinople, but Quarters 'em in one of the Suburbs of the City:"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/glanvill_NCE": {
+      "sha256": "a519a7633da835ea81d59f38e8b2af935482c5377ebd9c97a9b0358cb8f0a05e",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P004",
+              805,
+              870,
+              "la Nature est un grand Spectacle qui ressemble à celuy de l'Opera"
+            ]
+          ],
+          "target": [
+            [
+              "P004",
+              1158,
+              1194,
+              "Nature very much resembleth an Opera"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 10,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P021",
+              1712,
+              1862,
+              "civilement avec ceux qui ne le croyent pas,  & je me tiens toûjours en estat de me pouvoir ranger à leur opinion avec honneur, si elle avoit le dessus"
+            ]
+          ],
+          "target": [
+            [
+              "P012",
+              1195,
+              1293,
+              "I am (as some honest Gentlemen in point of Religion) still ready to embrace the prevailing Opinion"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 11,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P022",
+              968,
+              1081,
+              "Nostre Saint Denis c'est la Lune, & chacun de nous est ce Bourgeois de Paris, qui n'est jamais sorty de sa Ville."
+            ]
+          ],
+          "target": [
+            [
+              "P013",
+              766,
+              880,
+              "The Moon is our Greenwich, and every one of us as meer Cockneys as he that never was out of the sound of Bow-Bell."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 28,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P045",
+              470,
+              493,
+              "assortiment de couleurs"
+            ]
+          ],
+          "target": [
+            [
+              "P035",
+              505,
+              511,
+              "sorted"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 42,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P063",
+              1261,
+              1361,
+              "Ce sont quatre petites Planetes qui tournent autour de luy, comme nostre Lune tourne autour de nous."
+            ]
+          ],
+          "target": [
+            [
+              "P052",
+              1138,
+              1260,
+              "with his four Moons, or Yeomen of the Guard; they are four little Planets that turn round him, as our Moon turns round us."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 65,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P095",
+              920,
+              1066,
+              "les Oyseaux d'un Monde passent aisément dans un autre, & que l'on y peut dresser des Pigeons à porter des Lettres comme on fait icy dans le Levant"
+            ]
+          ],
+          "target": [
+            [
+              "P075",
+              867,
+              997,
+              "the Birds of one World, may easily fly into another; and that Pigeons may be train'd up to carry Letters, as they do in the Levant"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/glanvill_RW": {
+      "sha256": "28eb915bd5b460d739f990284f92b9deaa1be71ac1a960acd16595352c994255",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              249,
+              821,
+              "je vis que je ne sçavois par où commencer mon discours; car avec une personne comme elle qui ne sçavoit rien en matiere de Phisique, il faloit prendre les choses de bien loin, pour luy prouver que la Terre pouvoit estre une Planete; & les Planetes autant de Terres, & toutes les Etoiles des Mondes. J'en revenois toûjours à luy dire qu'il auroit mieux valu s'entretenir de bagatelles,  comme toutes personnes raisonnable auroient fait en nostre place. A la fin cependant, pour luy donner une idée générale de la Philosophie, voicy le raisonnement dans lequel je me jettay."
+            ]
+          ],
+          "target": [
+            [
+              "P004",
+              95,
+              394,
+              "I knew not where to begin; for to a Person who understood nothing of Natural Philosophy you must go a great way about to prove that the Earth may be a Planet, the Planets so many Earths, and all the Stars worlds; however to give her a general Notion of Philosophy, I at last resolv'd on this Method."
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 4,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              2912,
+              3320,
+              "Comme les mouuemens des Planetes ne sont pas si reguliers, qu'elles n'aillent tantost plus viste, tantost plus lentement, tantost en un sens, tantost en un autre, & qu'elles ne soient quelquefois plus éloignées de la Terre, quelquefois plus proches, les Anciens avoyent imaginé je ne sçay combien de Cercles differemment entrelassez les uns dans les autres, par lesquels ils sauvoyent toutes ces bizarreries."
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              2523,
+              2942,
+              "the Ancients did invent I do not know how many Orbs or Circles involv'd one within another, which they thought would salve all Objections; this confusion of Circles was so great, that at that time when they knew no better, a certain King of Arragon, a great Mathematician, but not much troubled with Religion, said, That had God consulted him when he made the World, he would have told him how to have fram'd it better."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 4,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P007",
+              2677,
+              2911,
+              "Je puis me vanter, repliquay-je, que je vous adoucis bien tout ce Sistême. Si je vous le donnois tel qu'il a esté conçû par Ptolomée son Auteur, ou par ceux qui y ont travaillé aprés luy, il vous jetteroit dans une épouvante horrible."
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              2149,
+              2353,
+              "However, Madam, said I, I will make it plainer; for should I give it you as it came from Ptolomy its Author, or from some who have since study'd it, I should fright you, I fancy, instead of diverting you."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P043",
+              137,
+              202,
+              "nous irions considerer à nostre aise les figures extraordinaires!"
+            ]
+          ],
+          "target": [
+            [
+              "P033",
+              97,
+              227,
+              "how pleasant would it be to see 'em lie scatter'd on the ground, where we might consider at our ease, their extraordinary Figures?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/glanvill_SC": {
+      "sha256": "6b40eba8f7c708444ac0b496c0195c5948f87fc3ac9a2c0393fceb478a8024a1",
+      "pairs": [
+        {
+          "chunk": 6,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P014",
+              1112,
+              1171,
+              "enfin, nous qui debiterons peut-estre encore des resveries."
+            ]
+          ],
+          "target": [
+            [
+              "P008",
+              871,
+              966,
+              "and at last our own dear Countrymen, it may be in some points as ridiculous as the best of 'em."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 21,
+          "index": 6,
+          "reason": "overlap",
+          "source": [
+            [
+              "P037",
+              7952,
+              8187,
+              "Il n'y a que la verité qui persuade, mesme sans avoir besoin de paroistre avec toutes ses preuves. Elle entre si naturellement dans l'esprit, qu'il semble qu'on ne fasse que se souvenir d'elle, quand on l'apprend pour la premiere fois."
+            ]
+          ],
+          "target": [
+            [
+              "P028",
+              7179,
+              7361,
+              "there is nothing perswades but Truth, it hath no need of all its proofs, but enters naturally into our Understanding; and when once we have learn'd it, we do nothing but think of it."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 41,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              508,
+              570,
+              "Quant aux taches du Soleil, ils n'en purent faire aucun usage."
+            ]
+          ],
+          "target": [
+            [
+              "P051",
+              555,
+              919,
+              "but the spots on the Sun are fallen to nothing; the actions of Pensilvania are not half so low, 'tis now discover'd that they are not Planets, but Clouds, Steams, or Dross, which rise upon the Sun, sometimes in great quantity, sometimes in less; sometimes they are dark, sometimes clear, sometimes they continue a great while, and sometimes they disappear as long."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 46,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P071",
+              774,
+              1161,
+              "comme le Vulgaire les craint, il passoit sa vie avec elles. Mais croiriez-vous bien ce qu'il craignoit en leur place? Si en sortant de son logis, la premiere personne qu'il rencontroit estoit une Vieille, si un Lievre traversoit son chemin, Ticho-Brahé croyoit que la journée devoit estre malheureuse, & retournoit promptement se renfermer chez luy, sans oser commencer la moindre chose."
+            ]
+          ],
+          "target": [
+            [
+              "P056",
+              1787,
+              2030,
+              "yet this great Man had as an unaccountable a fear, did a hare cross him, or were the first Person he met in a morning an old Woman, home presently went Ticho Brahe, he shut himself up for that day, and would not meddle with the least Business."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 59,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P088",
+              1082,
+              1243,
+              "Rien n'est si beau à se representer que ce nombre prodigieux de Tourbillons, dont le milieu est occupé par un Soleil qui fait tourner des Planetes autour de luy."
+            ]
+          ],
+          "target": [
+            [
+              "P069",
+              825,
+              1049,
+              "Nature hath spar'd no cost, even to profuseness, and nothing can be so glorious, as to see such a prodigious number of Vortex's, whose several centres are possess'd by a particular Sun, which makes the Planets turn round it."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 61,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P090",
+              938,
+              1183,
+              "accordez à un Mathematicien le moindre principe, il va vous en tirer une consequence, qu'il faudra que vous luy accordiez aussi, & de cette consequence encore une autre, & malgré vous-mesme il vous mene si loin, qu'à peine le pouvez-vous croire."
+            ]
+          ],
+          "target": [
+            [
+              "P071",
+              753,
+              1155,
+              "Allow never so little to a Lover, yet presently after you must grant him more; nay more and more, which will at last go a great way: In like manner, grant but a Mathematician one little Principle, he immediately draws a consequence from it, to which you must necessarily assent; and from this consequence another, till he leads you so far (whether you will or no) that you have much ado to believe him."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/glanvill_UP": {
+      "sha256": "2c16ecbf8b087dba4c88245c0d59f5510e1944d9b1021e15a98af925e5b59b59",
+      "pairs": [
+        {
+          "chunk": 39,
+          "index": 0,
+          "reason": "overlap",
+          "source": [
+            [
+              "P059",
+              0,
+              159,
+              "Je ne suis pas si touchée, dit la Marquise, de cette perte-là que sont les Habitans de Mercure, que de l'incommodité qu'ils reçoivent de l'excés de la chaleur."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              0,
+              140,
+              "What signifies the loss of a few fix'd Stars, says the Countess? I pity 'em for the excessive heat they  endure; let us give 'em some relief"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 39,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P060",
+              287,
+              450,
+              "C'est que ces contrées là ont beaucoup de Salpêtre; les exhalaisons en sont fort froides, & la force de la chaleur les fait sortir de la Terre en grande abondance."
+            ]
+          ],
+          "target": [
+            [
+              "P049",
+              502,
+              655,
+              "the reason is, they are full of Salt-Petre, which being exhal'd in great abundance by the excessive heat of the Sun, makes a perfect Winter at Midsummer."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 41,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              571,
+              691,
+              "Il se trouva que ce n'estoient point des Planetes, mais des nuages, des fumées, des écumes, qui s'élèvent sur le Soleil."
+            ]
+          ],
+          "target": [
+            [
+              "P051",
+              603,
+              799,
+              "the actions of Pensilvania are not half so low, 'tis now discover'd that they are not Planets, but Clouds, Steams, or Dross, which rise upon the Sun, sometimes in great quantity, sometimes in less"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 41,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              934,
+              1044,
+              "Il y a des temps où l'on en voit beaucoup, il y en a d'autres, & mesme assez longs, où il n'en paroist aucune."
+            ]
+          ],
+          "target": [
+            [
+              "P051",
+              843,
+              919,
+              "sometimes they continue a great while, and sometimes they disappear as long."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 50,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P078",
+              272,
+              370,
+              "Il n'en est tombé en partage qu'aux Planetes éloignées du Soleil, à la Terre, à Jupiter, à Saturne"
+            ]
+          ],
+          "target": [
+            [
+              "P060",
+              272,
+              571,
+              "for they are only divided among those Planets which are farthest distant from the Sun, the Earth, Jupiter, Saturn; indeed it was not worth while to give any to Mercury or Venus, they have too much light already; and they account their nights (as short as they are) a greater blessing than their day."
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 50,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P078",
+              372,
+              602,
+              "car ce n'estoit pas la peine d'en donner à Venus & à Mercure, qui ne reçoivent que trop de lumiere, dont les nuits sont fort courtes, & qui les comptent apparemment pour de plus grands bienfaits de la Nature que leurs jours mesmes"
+            ]
+          ],
+          "target": [
+            [
+              "P060",
+              387,
+              571,
+              "indeed it was not worth while to give any to Mercury or Venus, they have too much light already; and they account their nights (as short as they are) a greater blessing than their day."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/knight_IIM": {
+      "sha256": "a96e232d8c9470eb749446e7fdf2737bdbf5e23522c2f03ffc6fabdad6d735fa",
+      "pairs": [
+        {
+          "chunk": 1,
+          "index": 8,
+          "reason": "overlap",
+          "source": [
+            [
+              "P002",
+              1457,
+              1686,
+              "Ce n'est rien que la beauté, repliqua-t-elle, si elle ne touche. Avoüez que le jour ne vous eust jamais jetté dans une resverie aussi douce que celle où je vous ay veu prest de tomber tout à l'heure à la veuë de cette belle nuit."
+            ]
+          ],
+          "target": [
+            [
+              "P002",
+              1334,
+              1524,
+              "That's no Beauty, says she, unless it charm; you must confess that the day never put you into so sweet a Contemplation, as you were now fallen into at the prospect of this so bright a night."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 27,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P035",
+              1588,
+              1745,
+              "mais ce qui me console, c'est qu'il n'est pas possible que par tout ce que je vous dis, je ne vous fasse avoir bientost aussi une petite Phiole dans la Lune."
+            ]
+          ],
+          "target": [
+            [
+              "P030",
+              1467,
+              1631,
+              "but that which comforts me, is, that 'tis not impossible but that in all that I say to you, I shall procure you likewise a little Phiol in the Moon e're it be long."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P041",
+              189,
+              260,
+              "je suis encore trop heureuse que vous ayez rendu à la Lune ses Habitans"
+            ]
+          ],
+          "target": [
+            [
+              "P037",
+              181,
+              250,
+              "I am but too happy that you have restor'd to the Moon her Inhabitants"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P044",
+              2435,
+              2536,
+              "Enfin, à l'égard des Gens de la Lune, cette Lunette au travers de laquelle on voit tout, est changée."
+            ]
+          ],
+          "target": [
+            [
+              "P040",
+              1834,
+              2132,
+              "So that the Air of the Moon being of another nature than our Air, or having in it self a tincture of another colour, or at least being another mist that causes that change of colour in the celestial bodies, the Perspective through which all is seen, in respect of the people of the Moon is changed."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/knight_LS": {
+      "sha256": "bf0c7a82fdb1c98e1bfffcaff84f3f29846215271f8561f3eac10646ccb7c3a0",
+      "pairs": [
+        {
+          "chunk": 5,
+          "index": 9,
+          "reason": "overlap",
+          "source": [
+            [
+              "P008",
+              2296,
+              2542,
+              "Assurément, interrompis-je, c'est la mesme chose que si vous vous endormiez dans un Bateau qui allast sur la Riviere, vous vous retrouveriez à vostre réveil dans la mesme place, & dans la mesme situation à l'égard de toutes les parties du Bateau."
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              2151,
+              2359,
+              "Most true, said I, interrupting her, 'tis the same thing as if you slept upon the River in a Boat, you would find your self at waking in the same place and same scituation in respect of the parts of the Boat."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 5,
+          "index": 12,
+          "reason": "overlap",
+          "source": [
+            [
+              "P008",
+              3796,
+              3849,
+              "Voulez-vous que je fasse icy une figure sur le sable?"
+            ]
+          ],
+          "target": [
+            [
+              "P006",
+              3534,
+              3588,
+              "if you please, Ile draw you a Figure here in the dust."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P034",
+              276,
+              390,
+              "Je vous parle d'une des plus agréables folies de l'Arioste, & je suis seur que vous serez bien-aise de la sçavoir."
+            ]
+          ],
+          "target": [
+            [
+              "P029",
+              276,
+              375,
+              "'tis one of the most pleasant follys of Ariosio, and I am sure you will be well pleas'd to hear it."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 7,
+          "reason": "overlap",
+          "source": [
+            [
+              "P034",
+              996,
+              1138,
+              "Là il rencontre Saint Jean, qui luy dit que pour guerir la folie de Roland, il estoit necessaire qu'ils fissent ensemble le Voyage de la Lune."
+            ]
+          ],
+          "target": [
+            [
+              "P029",
+              958,
+              1100,
+              "he met there with St. Iohn, who told him, that to cure Roland's Madness it was necessary they should both together take a journey to the Moon."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 8,
+          "reason": "overlap",
+          "source": [
+            [
+              "P044",
+              1719,
+              2074,
+              "Mais quand mesme l'Air ne seroit pas coloré de luy-mesme, il est certain qu'au travers d'un gros broüillard, la lumiere d'un flambeau qu'on voit un peu de loin paroist toute rougeâtre, quoy que ce ne soit pas sa vraye couleur, & nostre Air n'est non plus qu'un gros broüillard, qui nous doit alterer la vraye couleur & du Ciel, & du Soleil, & des Etoiles."
+            ]
+          ],
+          "target": [
+            [
+              "P040",
+              1410,
+              1833,
+              "If that be so, the Rays of the Sun and Stars cannot pass through the Air. without receiving a little tincture of that colour, and losing some of their own; but were it so that the Air had no colour of its own, it is certain that the Light of a Flambeau seen through a thick mist appears red, though it be not its natural colour, and our Air is no more than a thick mist that changes the colour of the Heaven, Sun and Stars."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 10,
+          "reason": "overlap",
+          "source": [
+            [
+              "P044",
+              2211,
+              2434,
+              "Ainsi, puis que l'Air de la Lune est d'une autre nature que nostre Air, ou il est teint en luy-mesme d'une autre couleur, ou du moins c'est un autre broüillard qui cause une autre alteration aux couleurs des Corps celestes."
+            ]
+          ],
+          "target": [
+            [
+              "P040",
+              1834,
+              2132,
+              "So that the Air of the Moon being of another nature than our Air, or having in it self a tincture of another colour, or at least being another mist that causes that change of colour in the celestial bodies, the Perspective through which all is seen, in respect of the people of the Moon is changed."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 11,
+          "reason": "overlap",
+          "source": [
+            [
+              "P044",
+              2435,
+              2536,
+              "Enfin, à l'égard des Gens de la Lune, cette Lunette au travers de laquelle on voit tout, est changée."
+            ]
+          ],
+          "target": [
+            [
+              "P040",
+              1834,
+              2132,
+              "So that the Air of the Moon being of another nature than our Air, or having in it self a tincture of another colour, or at least being another mist that causes that change of colour in the celestial bodies, the Perspective through which all is seen, in respect of the people of the Moon is changed."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 53,
+          "index": 11,
+          "reason": "overlap",
+          "source": [
+            [
+              "P062",
+              2389,
+              2417,
+              "Cela n'est-il pas pitoyable?"
+            ]
+          ],
+          "target": [
+            [
+              "P058",
+              2134,
+              2153,
+              "is not that a pity?"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 92,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P105",
+              0,
+              397,
+              "Quoi, s'écria-t-elle, j'ay dans la teste tout le systeme de l'Univers! Je suis sçavante! Oüy, repliquay-je, vous l'estes assez raisonnablement, & vous l'estes avec la commodité de pouvoir ne rien croire de tout ce que je vous ay dit dés que l'envie vous en prendra. Je vous demande seulement pour recompense de mes peines de ne voir jamais le Soleil, ny le Ciel, ny les Etoiles, sans songer à moy."
+            ]
+          ],
+          "target": [
+            [
+              "P113",
+              0,
+              95,
+              "So, says she, I have now the whole System of the Universe in my Head; I am now a knowing Woman."
+            ],
+            [
+              "P114",
+              0,
+              286,
+              "You are, said I, reasonable enough, and you are so with this conveniency, that you may believe nothing of all that I have said to you, till you please your self. I only request, as a Recompence for my pains, that you will never look upon the Sun, Heaven or Stars without thinking on me."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/knight_NCE": {
+      "sha256": "60a52b0f3af2beacd9892f976878fb48615425737e7b43161bb07cb46fbfad36",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              585,
+              699,
+              "il auroit mieux valu s'entretenir de bagatelles,  comme toutes personnes raisonnable auroient fait en nostre place"
+            ]
+          ],
+          "target": [
+            [
+              "P003",
+              494,
+              594,
+              "it were much better to talk of trifles, as every reasonable person, were they in our place, would do"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 2,
+          "index": 5,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              548,
+              700,
+              "J'en revenois toûjours à luy dire qu'il auroit mieux valu s'entretenir de bagatelles,  comme toutes personnes raisonnable auroient fait en nostre place."
+            ]
+          ],
+          "target": [
+            [
+              "P003",
+              464,
+              595,
+              "So that I e'n told her again, it were much better to talk of trifles, as every reasonable person, were they in our place, would do."
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 14,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P021",
+              383,
+              648,
+              "du monde qui y demeura jusqu'au soir, selon l'ennuyeuse coutume de la Campagne. Encore leur fut-on bien obligé, car la Campagne leur donnoit aussi le droit de pousser leur visite jusqu'au lendemain, s'ils eussent voulu, & ils eurent l'honnesteté de ne le pas faire."
+            ]
+          ],
+          "target": [
+            [
+              "P015",
+              335,
+              607,
+              "who, according to the troublesome Custome in the Country, stay'd with her till Evening; and they were obliging in that too; for by the Custom in the Country they had a right to continue their Visits till next morning if they pleas'd; but they were so honest as to be gone."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 17,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P024",
+              953,
+              1039,
+              "nous paroist qu'une grosse masse, propre seulement à fournir de la pasture aux Animaux"
+            ]
+          ],
+          "target": [
+            [
+              "P019",
+              828,
+              893,
+              "she appears to us a great mass fit for nothing but to feed Cattel"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 38,
+          "index": 4,
+          "reason": "overlap",
+          "source": [
+            [
+              "P046",
+              128,
+              160,
+              "elle n'a changé que les Lunettes"
+            ]
+          ],
+          "target": [
+            [
+              "P042",
+              107,
+              136,
+              "only chang'd the Perspectives"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              670,
+              693,
+              "le menu Peuple de Venus"
+            ]
+          ],
+          "target": [
+            [
+              "P052",
+              629,
+              655,
+              "the little people of Venus"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              780,
+              812,
+              "valent les plus belles de Clesie"
+            ]
+          ],
+          "target": [
+            [
+              "P052",
+              743,
+              778,
+              "is beyond the most polite of Clelia"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 62,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P073",
+              783,
+              1142,
+              "On observe encore, on revoit la petite Planete, on s'asseure bien que ce n'est point une vision, on commence même à soupçonner qu'elle a un mouvement autour du Soleil; on trouve au bout de mille observations, que ce mouvement est d'une année; & enfin, grace à toutes les peines que se donnent les Sçavans,  on sçait dans Jupiter que nostre Terre est un Monde."
+            ]
+          ],
+          "target": [
+            [
+              "P067",
+              707,
+              1014,
+              "the little Planet is reviewed; people are certain that 'tis no Vision, and begin to suspect that it moves about the Sun, after a thousand Observations 'tis discover'd that that motion is annual, and at last, thanks to the pains and studies of the Virtuoso's, 'tis known in Iupiter that our Earth is a World,"
+            ]
+          ],
+          "source_method": "spacing",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 64,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P075",
+              589,
+              697,
+              "Elle est si grande, que s'ils navigent, asseurément leurs Cristophles Colombs ne sçauroient manquer d'employ"
+            ]
+          ],
+          "target": [
+            [
+              "P069",
+              612,
+              732,
+              "it is so big, that if they have the Art of Navigation, their Christopher Columba's have most certainly imployment enough"
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/knight_RW": {
+      "sha256": "7e02a6a2ae873306692cb3a9f6ed2dcd3448cd2ded1cef87fb6c492118462b7e",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P004",
+              393,
+              457,
+              "Mais on veut sçavoir plus qu'on ne voit, c'est-là la difficulté."
+            ]
+          ],
+          "target": [
+            [
+              "P003",
+              1013,
+              1089,
+              "but we are willing to know more than we can see, and there's the difficulty."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 3,
+          "index": 2,
+          "reason": "overlap",
+          "source": [
+            [
+              "P006",
+              636,
+              735,
+              "au lieu que les Etoiles Fixes sont toûjours dans la mesme situation, les unes à l'égard des autres."
+            ]
+          ],
+          "target": [
+            [
+              "P004",
+              630,
+              710,
+              "whereas the fixed Stars have ever in respect of one another, the same Situation."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 26,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P034",
+              276,
+              390,
+              "Je vous parle d'une des plus agréables folies de l'Arioste, & je suis seur que vous serez bien-aise de la sçavoir."
+            ]
+          ],
+          "target": [
+            [
+              "P029",
+              206,
+              375,
+              "you must inquire of Astolphus, who was conducted thither by St. Iohn, 'tis one of the most pleasant follys of Ariosio, and I am sure you will be well pleas'd to hear it."
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 36,
+          "index": 3,
+          "reason": "overlap",
+          "source": [
+            [
+              "P044",
+              1055,
+              1165,
+              "Cette Lunette, c'est nostre Air, mêlé comme il est de vapeurs & d'exhalaisons, & qui ne s'étend pas bien haut."
+            ]
+          ],
+          "target": [
+            [
+              "P040",
+              847,
+              1060,
+              "We behold all those Objects here through a kind of natural Perspective which shews them otherwise than they are, that Perspective is our Air, mixt as it is with Vapours and Exhalations, which extend not very high."
+            ]
+          ],
+          "source_method": "case",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 89,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P102",
+              290,
+              437,
+              "les nostres, qui ne sont pas faites de la mesme maniere, ne seroient pas si propres à se faire craindre, quand elles iroient dans les autres Mondes"
+            ]
+          ],
+          "target": [
+            [
+              "P101",
+              246,
+              372,
+              "whereas ours, that are not made after the same manner, are not so proper to cause Fear, should they be sent into other Worlds."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/knight_SC": {
+      "sha256": "a54413a5ea4a5ae8594ff9d291278cc214a5a63eca1de3a48b71326f66f6f3fc",
+      "pairs": [
+        {
+          "chunk": 8,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P012",
+              998,
+              1181,
+              "tantost des Villes à clochers, tantost des Villes à longues aiguilles qui ont des Croissans, tantost des Villes à Tours de Porcelaine, tantost de grands Païs qui n'ont que des Cabanes"
+            ]
+          ],
+          "target": [
+            [
+              "P009",
+              1841,
+              2110,
+              "by and by Towns with Steeples, then Towns with long Spires and Crescents, next Towns with Towers of Porcelain, then a large Country that has nothing but Cabins, here a vast Sea, there a frightful Desart, and in fine, all the infinite variety upon the face of the Earth."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 29,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P037",
+              6723,
+              7213,
+              "on jugea que l'Ocean couvrait toute la Terre, hormis ce qui en estoit connu alors, & qu'il n'y avoit point d'Antipodes, car on n'en avoit jamais oüy parler, & puis auroient-ils eu les pieds en haut, & la teste en bas? Aprés ce beau raisonnement, on découvre pourtant les Antipodes. Nouvelle reformation à la Carte, nouvelle moitié de la Terre. Vous m'entendez-bien, Madame, ces Antipodes là qu'on a trouvez contre toute esperance, devroient nous apprendre à estre retenus dans nos jugemens."
+            ]
+          ],
+          "target": [
+            [
+              "P033",
+              6448,
+              6799,
+              "Understand me well, Madam; Those Antipodes so discover'd beyond all expectation, ought to instruct us to be wary in our Judgment. The Discovery of the World will possibly be finished by us, and we shall know all as far as the Moon: We have not yet attain'd so far; because as yet all the Earth is not discover'd, and because all must be done in order."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 40,
+          "index": 0,
+          "reason": "unmatched",
+          "source": [
+            [
+              "P049",
+              1699,
+              2821,
+              "Sur Vénus je reprens le Saint Denis. Venus tourne sur elle-mesme, & autour du Soleil comme la Lune, on découvre avec les Lunettes d'approche, que Venus aussi-bien que la Lune, est tantost en Croissant, tantost en Décours, tantost pleine selon les diverses situations où elle est à l'égard de la Terre. La Lune selon toutes les apparences est habitée, pourquoy Vénus ne le sera-t-elle pas aussi? Mais, interrompit-elle, en disant toûjours Pourquoy non, vous m'allez mettre des Habitans dans toutes les Planetes? N'en doutez pas, répliquay-je, ce Pourquoy a une vertu qui suffira pour peupler tout. Nous voyons que toutes les Planetes sont de la mesme nature, toutes des Corps opaques qui ne reçoivent de la lumiere que du Soleil, qui se la renvoyent les uns aux autres, & qui n'ont que les mesmes mouvemens, jusque là tout est égal. Cependant il faudroit concevoir que ces grands Corps auroient esté faits pour n'estre point habitez, que ce seroit là leur condition naturelle, & qu'il y auroit une exception justement en faveur de la Terre toute seule. Qui voudra le croire, le croye; pour moy, je ne m'y puis pas resoudre?"
+            ]
+          ],
+          "target": [
+            [
+              "P044",
+              1585,
+              1936,
+              "Leaving the Moon and bending our Course toward the Sun, we meet Venus, and in Venus I return again to Saint Denis. Venus turns about her self and about the Sun, as the Moon doth; and it is found by the Telescope that Venus, as well as the Moon, has her Increases and Decreases, and is full, according to her diverse scituation in respect of the Earth."
+            ],
+            [
+              "P045",
+              0,
+              690,
+              "The Moon according to all appearance is inhabited, why not Venus as well? But, says she, in saying still, Why not, you seem to design Inhabitants for all the Planets. Doubt it not, said I, that Why has a vertue in it sufficient to people all. We see that the Planets are all of the same nature, all opaque bodies that receive no Light but the Suns, which they reflect from one to another, & have all the same motions; thus far all are equal. In the mean time we must conceive that those great bodies are made to be uninhabited, that that's their natural Condition, and that the Earth only was exempted from it. He that will believe so, let him believe; for my part I cannot concur with him."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "spacing"
+        },
+        {
+          "chunk": 60,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P071",
+              685,
+              732,
+              "un des plus grands Astronomes qui furent jamais"
+            ]
+          ],
+          "target": [
+            [
+              "P065",
+              1783,
+              1844,
+              "the famous Tycho Brahe, the greatest Astronomer that ever was"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    },
+    "gpt/knight_UP": {
+      "sha256": "8c2cb1160203d99d66642ca295d16c0e60a3cb90523fa1d55ee67f3f78bc3510",
+      "pairs": [
+        {
+          "chunk": 2,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P003",
+              305,
+              547,
+              "car avec une personne comme elle qui ne sçavoit rien en matiere de Phisique, il faloit prendre les choses de bien loin, pour luy prouver que la Terre pouvoit estre une Planete; & les Planetes autant de Terres, & toutes les Etoiles des Mondes."
+            ]
+          ],
+          "target": [
+            [
+              "P003",
+              287,
+              463,
+              "for with such a person that knew nothing of Natural Philosophy, it was requisite to go far about to make her apprehend that the Earth might be a Planet, and every Star a World."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 33,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P041",
+              262,
+              422,
+              "Je suis mesme fort contente que vous luy donniez un Air qui l'envelope en son particulier, il me sembleroit desormais que sans cela une Planete seroit trop nuë."
+            ]
+          ],
+          "target": [
+            [
+              "P037",
+              316,
+              364,
+              "for otherwise I should think a Planet too naked."
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        },
+        {
+          "chunk": 47,
+          "index": 1,
+          "reason": "overlap",
+          "source": [
+            [
+              "P056",
+              815,
+              855,
+              "Le climat est tres-favorable aux Amours."
+            ]
+          ],
+          "target": [
+            [
+              "P052",
+              780,
+              825,
+              "the Climate is extremely favourable for Love;"
+            ]
+          ],
+          "source_method": "literal",
+          "target_method": "literal"
+        }
+      ]
+    }
+  }
+}

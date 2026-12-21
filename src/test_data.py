@@ -70,6 +70,59 @@ class DataTests(unittest.TestCase):
         for value in (html, xml):
             self.assertEqual(''.join(ET.fromstring('<root>' + value + '</root>').itertext()), text)
 
+    def test_fragment_membership(self):
+        html, xml = render('a&bcd', [(0, 3, 0), (1, 4, 1), (1, 4, 2), (4, 5, 0)],
+                           'RW', 'target', 7)
+        for markup, selector, attr, prefix in (
+                (html, './/span/span', 'data-index', ''), (xml, './/RW', 'refs', '7.')):
+            root = ET.fromstring('<root>' + markup + '</root>')
+            self.assertEqual(''.join(root.itertext()), 'a&bcd')
+            self.assertEqual([e.get(attr).replace(prefix, '') for e in root.findall(selector)],
+                             ['0', '0 1 2', '1 2', '0'])
+
+    def test_recovered_ranges(self):
+        """Reconstruct both sides and exports from the actual checked-in viewer files."""
+        manifest = json.loads((DATA / 'recoveries.json').read_bytes())['datasets']
+        verified = 0
+        for key, entry in manifest.items():
+            cache = json.loads((DATA / 'cache' / (key + '.json')).read_bytes())['chunks']
+            rows = json.loads((DATA / 'results' / (key + '.json')).read_bytes())['chunks']
+            model, name = key.split('/')
+            exports = DATA / 'cache/extracted' / model
+            xml = (exports / 'xml' / (name + '.xml')).read_text(encoding='utf-8')
+            txt = (exports / 'txt' / (name + '.txt')).read_text(encoding='utf-8')
+            self.assertEqual(xml.split('<root>\n')[1].split('</root>')[0].replace('&amp;', '&'), txt)
+            exported = {p.tag: p for p in ET.fromstring(xml)}
+            for pair in entry['pairs']:
+                cid, i = pair['chunk'], pair['index']
+                chunk = cache[cid]
+                self.assertIn(i, chunk['recovered'])
+                self.assertEqual(chunk['explanations'][i], rows[cid]['explanations'][i])
+                for field, side in [('sourceHtml', 'source'), ('aiHtml', 'target')]:
+                    root = ET.fromstring('<root>' + chunk[field] + '</root>')
+                    expected = {(pid, j) for pid, a, b, _ in pair[side] for j in range(a, b)}
+                    actual, saved = set(), set()
+                    for p in root:
+                        pid = p.text[:4]
+                        pos = len(p.text) - 6  # strip the viewer's "P001: " prefix
+                        for outer in p.findall('span'):
+                            part = outer[0]
+                            if str(i) in part.get('data-index').split():
+                                actual.update((pid, j) for j in range(pos, pos + len(part.text)))
+                            pos += len(part.text) + len(outer.tail or '')
+                        if side == 'target':
+                            para = exported[pid]
+                            pos = len(para.text or '')
+                            for tag in para:
+                                if f'{cid}.{i}' in tag.get('refs', '').split():
+                                    saved.update((pid, j) for j in range(pos, pos + len(tag.text)))
+                                pos += len(tag.text or '') + len(tag.tail or '')
+                    self.assertEqual(actual, expected, (key, cid, i, side))
+                    if side == 'target':
+                        self.assertEqual(saved, expected, (key, cid, i))
+                verified += 1
+        self.assertEqual(verified, 235)
+
     def test_glanvill_html_regression(self):
         row = json.loads((DATA / 'results/gpt/glanvill_RW.json').read_bytes())['chunks'][2]
         data, _, _ = build([row], 'RW', [])
