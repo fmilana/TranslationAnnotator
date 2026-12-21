@@ -5,23 +5,12 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
       <title>Translation Annotator</title>
       
-      <!-- Bootstrap CSS (Dark Mode) -->
-      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-
-      <!-- Bootstrap Icons -->
-      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-      
-      <!-- Custom Styles -->
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+      <link rel="stylesheet" href="vendor/bootstrap/dist/css/bootstrap.min.css">
+      <link rel="stylesheet" href="vendor/bootstrap-icons/font/bootstrap-icons.min.css">
       <link rel="stylesheet" href="style.css">
-
-      <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.6.2"></script>
-
-      <!-- Bootstrap JS (for interactivity if needed) -->
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-      <!-- JSZip library -->
-      <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-
+      <script src="vendor/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="vendor/jszip/dist/jszip.min.js"></script>
       <!-- Custom Script -->
       <script src="main.js"></script>
   </head>
@@ -113,15 +102,15 @@
                         <tr>
                             <th scope="col">
                               Source Text
-                              <div id="fontenelleLabel" class="count-badge dark-mode" id="sourceCount">Fontenelle</div>
+                              <div id="fontenelleLabel" class="count-badge dark-mode">Fontenelle</div>
                             </th>
                             <th scope="col">
                                 Manual Annotation on Target Text
-                                <div id="manualCount" class="count-badge dark-mode" id="manualCount">No occurrences</div>
+                                <div id="manualCount" class="count-badge dark-mode">No occurrences</div>
                             </th>
                             <th scope="col">
                                 AI-Generated Annotation on Target Text
-                                <div id="aiCount" class="count-badge dark-mode" id="aiCount">No occurrences</div>
+                                <div id="aiCount" class="count-badge dark-mode">No occurrences</div>
                             </th>
                         </tr>
                     </thead>
