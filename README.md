@@ -61,10 +61,6 @@ Use a separate current Python environment and `python -m pip install -r requirem
 
 `python src/call.py --translator knight --tag IIM --model gpt --test` sends two real chunks to the provider and can incur charges. Omit `--test` for a full run. Each invocation writes checkpoints under a unique ignored `runs/test/` or `runs/full/` directory. New experiments are separate from the historical viewer. Review results and model labels before publishing any replacements.
 
-### Historical coverage
-
-The concordance now places Knight P100 with P099 under Fontenelle P101. All 18 historical Knight runs omitted P100 from their input. The viewer identifies that gap, and exports include the restored text without predicted tags. Glanvill P043 contains only a page reference. Each of the 54 original model response files remains unchanged.
-
 ### Counting annotations in exports
 
 In chunks with recoveries, category tags in TXT and XML have a `refs` attribute. For example, `<RW refs="2.0 2.1">…</RW>` marks text shared by proposals 0 and 1 in chunk 2. A reference can recur across fragments or paragraphs. The text between discontinuous fragments stays outside that proposal. Count each distinct reference once per file and add one for every ordinary category tag without references. This preserves the original plain tag format in unaffected chunks. Existing readers that match only literal opening tags such as `<RW>` need to account for attributes.
