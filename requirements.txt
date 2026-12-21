@@ -3,6 +3,4 @@ anthropic
 openai
 tenacity
 tqdm
-pandas
-chardet
 google-genai

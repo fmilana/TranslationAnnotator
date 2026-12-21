@@ -1,6 +1,7 @@
 import os
 import json
-import logging
+from pathlib import Path
+from tempfile import mkdtemp
 import argparse
 from preprocess import untag
 from dotenv import load_dotenv
@@ -46,6 +47,11 @@ def main():
     # Load environment variables
     load_dotenv(dotenv_path=os.path.join(os.path.dirname(__file__), '..', '.env'))
 
+    model_id = os.getenv({'claude': 'ANTHROPIC_MODEL', 'gpt': 'OPENAI_MODEL',
+                          'gemini': 'GEMINI_MODEL'}[selected_model])
+    if not model_id:
+        parser.error('Set the provider model ID in .env before making paid requests')
+
     if 'claude' in selected_model:
         api_key = os.getenv('ANTHROPIC_API_KEY')
         if not api_key:
@@ -78,6 +84,13 @@ def main():
         data = json.load(file)
 
     results = []
+    mode = 'test' if args.test else 'full'
+    parent = Path('runs') / mode / selected_model
+    parent.mkdir(parents=True, exist_ok=True)
+    run = Path(mkdtemp(prefix=f'{args.translator}_{args.tag}_', dir=parent))
+    print(f'Writing {model_id} results to {run}')
+    destination = run / f'{args.translator}_{args.tag}.json'
+
 
     chunks = [data['chunks'][5], data['chunks'][47]] if args.test else data['chunks']
 
@@ -90,7 +103,7 @@ def main():
 
         if 'claude' in selected_model:
             response = completion_with_backoff(
-                model='claude-3-7-sonnet-latest',
+                model=model_id,
                 max_tokens=4096,
                 system=system_prompt,
                 messages=[
@@ -101,7 +114,7 @@ def main():
 
         elif 'gpt' in selected_model:
             response = completion_with_backoff(
-                model='gpt-4.1-2025-04-14',
+                model=model_id,
                 messages=[
                     {'role': 'system', 'content': system_prompt},
                     {'role': 'user', 'content': user_prompt}
@@ -111,37 +124,24 @@ def main():
 
         elif 'gemini' in selected_model:
             response = completion_with_backoff(
-                model='gemini-2.5-pro-preview-05-06',
+                model=model_id,
                 contents='\n\n'.join([system_prompt, user_prompt])
             )
             response_content = response.text
 
-        source_segments = target_segments = explanations = ''
-
-        # Try parsing JSON response
         try:
-            if not response_content:
-                raise ValueError("Empty or None response_content")
-
-            response_content = response_content.removeprefix('```json\n').removesuffix('```')
-            response_json = json.loads(response_content)
-            source_segments = response_json.get('source_segments', '')
-            target_segments = response_json.get('target_segments', '')
-            explanations = response_json.get('explanations', '')
-
-        except (json.JSONDecodeError, ValueError, AttributeError) as e:
-            print(f'Error parsing JSON for chunk {chunk["chunk_id"]}: {e}')
-            try:
-                if response_content:
-                    escaped_content = response_content.replace('"', '\\"')
-                    response_json = json.loads(escaped_content)
-                    source_segments = response_json.get('source_segments', '')
-                    target_segments = response_json.get('target_segments', '')
-                    explanations = response_json.get('explanations', '')
-            except Exception as e2:
-                print(f"Failed to parse JSON even after escaping for chunk {chunk['chunk_id']}.")
-                print(f"Error: {e2}")
-                print(f"Response content: {response_content}")
+            content = (response_content or '').strip()
+            if content.startswith('```json') and content.endswith('```'):
+                content = content[7:-3]
+            parsed = json.loads(content)
+            source_segments, target_segments, explanations = arrays = [
+                parsed[key] for key in ('source_segments', 'target_segments', 'explanations')]
+            if any(not isinstance(a, list) or not all(isinstance(s, str) for s in a)
+                   for a in arrays) or len(set(map(len, arrays))) != 1:
+                raise ValueError('Expected three parallel lists of strings')
+        except (ValueError, KeyError, TypeError) as error:
+            (run / 'invalid-response.txt').write_text(response_content or '', encoding='utf-8')
+            raise ValueError(f'Invalid response for chunk {chunk["chunk_id"]}') from error
 
         results.append({
             'chunk_id': chunk['chunk_id'],
@@ -154,12 +154,13 @@ def main():
             'explanations': explanations
         })
 
-    os.makedirs(f'app/data/results/{selected_model}', exist_ok=True)
+        snapshot = {'model': model_id, 'mode': mode, 'chunks': results}
+        temporary = destination.with_suffix('.tmp')
+        temporary.write_text(json.dumps(snapshot, indent=2), encoding='utf-8')
+        temporary.replace(destination)
 
-    with open(f'app/data/results/{selected_model}/{args.translator}_{args.tag}.json', 'w', encoding='utf-8') as file:
-        json.dump({'chunks': results}, file, indent=2)
+    print(f'Saved {len(results)} chunks to {destination}')
 
-    print(f"✅ Saved results for {args.translator} with tag <{args.tag}>")
 
 if __name__ == '__main__':
     main()

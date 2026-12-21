@@ -619,9 +619,9 @@
     {
       "chunk_id": 88,
       "source_ids": "P101",
-      "target_ids": "P099",
+      "target_ids": "P099, P100",
       "source_manual": "<P101>J'entends, dit-elle. <NCP></NCP>. Nous ne les laissons pas entrer jusque dans le cœur de nostre Tourbillon, & avec nos Planetes, nous les recevons comme le Grand Seigneur reçoit les Ambassadeurs qu'on luy envoye. Il ne leur fait pas l'honneur de les loger à Constantinople, mais seulement dans un Fauxbourg de la Ville. <IIM>Nous avons encore cela de commun avec les Ottomans</IIM>, repris-je, qu'ils reçoivent des Ambassadeurs sans en renvoyer, & que nous ne renvoyons point de nos Planetes aux Mondes voisins.</P101>",
-      "target_manual": "<P099>I understand you well, said she, we suffer them not to enter into the heart of our Vortex, and with our own Planets; but we receive them as the Grand Seignior, receives Embassadours; He doth not honour them with Lodgings in Constantinople, but only in the Suburbs of he Town.</P099>"
+      "target_manual": "<P099>I understand you well, said she, we suffer them not to enter into the heart of our Vortex, and with our own Planets; but we receive them as the Grand Seignior, receives Embassadours; He doth not honour them with Lodgings in Constantinople, but only in the Suburbs of he Town.</P099> <P100>We have this likewise, said I, in common with the Ottomans, that as they receive Embassadours, but send none; so we send none of our Planets to the neighbouring Worlds.</P100>"
     },
     {
       "chunk_id": 89,

@@ -1,7 +1,6 @@
 import json
-import pandas as pd
+import csv
 import re
-import chardet
 import xml.etree.ElementTree as ET
 
 
@@ -40,6 +39,8 @@ def extract_paragraphs(xml_file):
     paragraphs = []
     for para in root:  # Iterate over paragraph elements (e.g., <P021>)
         para_id = para.tag  # Extract paragraph ID (e.g., P021)
+        if para_id != f'P{len(paragraphs) + 1:03d}':
+            raise ValueError(f'Unexpected paragraph {para_id} in {xml_file}')
         para_text = get_text_with_tags(para)  # Extract full text, including nested tags
         para_text = clean_text(para_text)  # Apply text cleaning
         
@@ -48,7 +49,7 @@ def extract_paragraphs(xml_file):
     return paragraphs
 
 
-def align_paragraphs(source_paragraphs, translator_paragraphs, concordance_df, translator):
+def align_paragraphs(source_paragraphs, translator_paragraphs, concordance, translator):
     """Align paragraphs based on concordance mappings."""
     aligned_chunks = []
 
@@ -60,11 +61,11 @@ def align_paragraphs(source_paragraphs, translator_paragraphs, concordance_df, t
 
     counter = 0
 
-    for i, row in concordance_df.iterrows():
+    for i, row in enumerate(concordance):
         source_para_id = row['fontenelle']
         translator_para_id = row[translator]
 
-        if pd.notna(source_para_id) and pd.notna(translator_para_id):
+        if source_para_id and translator_para_id:
             if i > 0:
                 aligned_chunks.append({
                     'chunk_id': counter,
@@ -88,11 +89,11 @@ def align_paragraphs(source_paragraphs, translator_paragraphs, concordance_df, t
 
             
 
-        elif pd.notna(source_para_id):
+        elif source_para_id:
             source_para_batch.append(source_paragraphs[int(source_para_id[1:]) - 1])
             source_id_batch.append(source_para_id)
 
-        elif pd.notna(translator_para_id):
+        elif translator_para_id:
             translator_para_batch.append(translator_paragraphs[int(translator_para_id[1:]) - 1])
             translator_id_batch.append(translator_para_id)
 
@@ -109,7 +110,8 @@ def align_paragraphs(source_paragraphs, translator_paragraphs, concordance_df, t
 
 
 if __name__ == '__main__':
-    concordance_df = pd.read_csv('app/data/raw/concordance.csv')
+    with open('app/data/raw/concordance.csv', encoding='utf-8-sig', newline='') as file:
+        concordance = list(csv.DictReader(file))
 
     # Extract paragraphs from the source XML
     source_paragraphs = extract_paragraphs('app/data/raw/fontenelle_tagged.xml')
@@ -120,7 +122,7 @@ if __name__ == '__main__':
         translator_paragraphs = extract_paragraphs(f'app/data/raw/{translator}_tagged.xml')
 
         # Align paragraphs based on the concordance file
-        aligned_chunks = align_paragraphs(source_paragraphs, translator_paragraphs, concordance_df, translator)
+        aligned_chunks = align_paragraphs(source_paragraphs, translator_paragraphs, concordance, translator)
 
         # Save the output as JSON
         output_data = {'chunks': aligned_chunks}

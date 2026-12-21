@@ -1,22 +1,9 @@
-Requires:
-- build/mac-cert.p12
-- app/.env.mac with:
-    - APPLEID
-    - APPLEIDPASS
-    - APPLETEAMID
-    - CSC_LINK
-    - CSC_KEY_PASSWORD
-- app/.env.win with:
-    - CSC_LINK
-    - CSC_KEY_PASSWORD
+Use Node.js 22.12+ from app/. Run npm ci and npm test.
+Use npm run build:mac, npm run build:win or npm run build:linux
+on the target platform. Output is written to app/dist.
 
-1. Navigate to /app
-2. Install:
-    - NodeJS
-    - Electron
-    - electron-builder
-    - dotenv
-    - dotenv-cli
-3. Run "npm run build:[win/mac/linux]"
-    - Wait for codesigning and notarization (mac)
-    - Find executables in /dist
+Signing is required for release builds. Configure electron-builder
+credentials locally in app/.env.mac or app/.env.win, including CSC_LINK
+and CSC_KEY_PASSWORD where applicable. For macOS notarization use
+APPLE_ID, APPLE_APP_SPECIFIC_PASSWORD and APPLE_TEAM_ID.
+Never commit credentials or certificates.
