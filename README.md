@@ -13,7 +13,7 @@ Click a highlight in the source or AI column to see its explanation. A double un
 Click Save All to export all combinations of translator and tag as individual txt and xml files.
 ## Local verification
 
-Run `python3 -m http.server 8000 --bind 127.0.0.1` from this checkout and open http://127.0.0.1:8000/. The UI libraries and dataset are bundled. Save All downloads one ZIP with 114 TXT and XML files. The AI badge distinguishes displayed highlights from total model proposals.
+Run `python3 -m http.server 8000 --bind 127.0.0.1` from this checkout and open http://127.0.0.1:8000/. The UI libraries and dataset are bundled. Save All downloads one ZIP with 114 TXT and XML files. The AI badge counts each highlighted annotation once, even when it spans several passages.
 
 The main branch contains the original responses, review log, snapshot generator and browser tests. Regenerate from main using `python3 src/build_data.py --web ../TranslationAnnotator-web` and compare the two viewers before publishing.
 
