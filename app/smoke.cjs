@@ -132,7 +132,7 @@ async function exercise(page, desktop) {
     const names = (await fs.readdir(root, {recursive:true})).filter(f => /\.(txt|xml)$/.test(f));
     assert.equal(names.length, 114);
     for (const name of names) {
-      const got = zip ? await zip.file(name).async('nodebuffer')
+      const got = zip ? await zip.file(name.split(path.sep).join('/')).async('nodebuffer')
         : await fs.readFile(path.join(dir, 'Translation Annotator Results', name));
       assert.ok(got.equals(await fs.readFile(path.join(root, name))), name);
     }
@@ -146,8 +146,12 @@ async function exercise(page, desktop) {
 async function run() {
   const desktop = await _electron.launch(process.env.PACKAGED_APP
     ? {executablePath: process.env.PACKAGED_APP} : {args:[__dirname]});
-  try { await exercise(await desktop.firstWindow(), desktop); }
+  try {
+    assert.equal(await desktop.evaluate(({ app }) => app.getVersion()), require('./package.json').version);
+    await exercise(await desktop.firstWindow(), desktop);
+  }
   finally { await desktop.close(); }
+  if (process.argv.includes('--desktop-only')) return;
   const server = http.createServer(async (req, res) => {
     try {
       const file = path.resolve(web, '.' + req.url.split('?')[0]);

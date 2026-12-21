@@ -1,0 +1,66 @@
+name: Test desktop downloads
+on:
+  workflow_dispatch:
+  push:
+    branches: ['codex/release-1.1.0']
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - name: Preserve the archived corpus bytes
+        working-directory: .
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.14.0'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --no-fund
+      - run: python -B ../src/test_data.py
+      - run: python -B ../src/build_data.py --check
+      - name: Package and exercise the Windows portable executable
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          npx --no-install electron-builder --win portable --x64 --publish never -c.forceCodeSigning=false -c.win.signExecutable=false
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $exe = Get-Item dist/*.exe
+          if (@($exe).Count -ne 1) { throw 'Expected one portable executable' }
+          $env:PACKAGED_APP = Join-Path $PWD "dist/TranslationAnnotator-$version-win-x64.exe"
+          Move-Item $exe.FullName $env:PACKAGED_APP
+          node smoke.cjs --desktop-only
+      - name: Package and exercise the Linux AppImage payload
+        if: runner.os == 'Linux'
+        run: |
+          npx --no-install electron-builder --linux AppImage --x64 --publish never -c.forceCodeSigning=false
+          version=$(node -p "require('./package.json').version")
+          image="dist/TranslationAnnotator-$version-linux-x64.AppImage"
+          mv dist/*.AppImage "$image"
+          chmod +x "$image"
+          "$image" --appimage-extract >/dev/null
+          PACKAGED_APP="$PWD/squashfs-root/AppRun" xvfb-run -a node smoke.cjs --desktop-only
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ runner.os }}
+          path: |
+            app/dist/TranslationAnnotator-*-win-x64.exe
+            app/dist/TranslationAnnotator-*-linux-x64.AppImage
+          if-no-files-found: error
+          compression-level: 0
