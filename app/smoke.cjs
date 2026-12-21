@@ -39,8 +39,10 @@ async function exercise(page, desktop) {
       for (const [i, tag] of ['IIM','SC','LS','RW','UP','NCE'].entries()) {
         await choose('tag', i);
         const data = require('./data/cache/' + model + '/' + translator + '_' + tag + '.json');
+        const category = ['Indirect Manipulation', 'Self-Censorship', 'Language Simplification',
+          'Explicitation', 'Added Text', 'Domestication'][i];
         await page.waitForFunction(count => document.querySelector('#aiCount').textContent === count,
-          data.counts.ai + ' highlighted of ' + data.counts.proposed + ' proposed');
+          data.counts.ai + ' occurrences of ' + category);
         assert.equal(await page.locator('#comparisonTableBody tr').count(), data.chunks.length);
         const pairs = manifest.datasets[model + '/' + translator + '_' + tag]?.pairs || [];
         const observed = await page.evaluate(({pairs, expected}) => {

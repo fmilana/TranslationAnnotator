@@ -186,7 +186,7 @@ document.addEventListener("DOMContentLoaded", function () {
         setupCellEventListeners(target, source, chunk);
       }
       manual.textContent = `${data.counts.manual} occurrences of ${tags[tag]}`;
-      ai.textContent = `${data.counts.ai} highlighted of ${data.counts.proposed} proposed`;
+      ai.textContent = `${data.counts.ai} occurrences of ${tags[tag]}`;
       if (firstLoad && !window.electron) createWelcomePopup();
       firstLoad = false;
     } catch (error) {
