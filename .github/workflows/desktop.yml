@@ -34,17 +34,47 @@ jobs:
       - run: npm ci --no-fund
       - run: python -B ../src/test_data.py
       - run: python -B ../src/build_data.py --check
-      - name: Package and exercise the Windows portable executable
+      - name: Package Windows x64
         if: runner.os == 'Windows'
         shell: pwsh
+        timeout-minutes: 8
         run: |
           node .\node_modules\electron-builder\cli.js --win portable --x64 --publish never '-c.forceCodeSigning=false'
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
           $exe = Get-Item dist/*.exe
           if (@($exe).Count -ne 1) { throw 'Expected one portable executable' }
-          $env:PACKAGED_APP = Join-Path $PWD "dist/TranslationAnnotator-$version-win-x64.exe"
-          Move-Item $exe.FullName $env:PACKAGED_APP
+          Move-Item $exe.FullName "dist/TranslationAnnotator-$version-win-x64.exe"
+      - name: Launch portable wrapper and verify extracted payload
+        if: runner.os == 'Windows'
+        shell: pwsh
+        timeout-minutes: 3
+        run: |
+          $wrapper = Start-Process -FilePath (Get-Item dist/*.exe).FullName -PassThru
+          for ($i=0; $i -lt 90; $i++) {
+            Start-Sleep 1
+            $window = Get-Process -Name TranslationAnnotator -ErrorAction SilentlyContinue |
+              Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -like '*Translation*' } |
+              Select-Object -First 1
+            if ($window) { break }
+          }
+          if (!$window) { throw 'Portable launcher did not open the viewer' }
+          Write-Host $window.MainWindowTitle
+          $folder = Split-Path $window.Path
+          foreach ($part in 'TranslationAnnotator.exe', 'resources/app.asar') {
+            if ((Get-FileHash "$folder/$part").Hash -ne (Get-FileHash "dist/win-unpacked/$part").Hash) {
+              throw "Portable payload mismatch for $part"
+            }
+          }
+          $window.CloseMainWindow()
+          if (!$wrapper.WaitForExit(30000)) { throw 'Portable launcher did not close' }
+          if ($wrapper.ExitCode -ne 0) { throw 'Portable launcher failed' }
+      - name: Exercise Windows application inside the portable executable
+        if: runner.os == 'Windows'
+        shell: pwsh
+        timeout-minutes: 5
+        run: |
+          $env:PACKAGED_APP = (Get-Item dist/win-unpacked/TranslationAnnotator.exe).FullName
           node smoke.cjs --desktop-only
       - name: Package and exercise the Linux AppImage payload
         if: runner.os == 'Linux'
