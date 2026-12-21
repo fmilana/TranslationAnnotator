@@ -428,3 +428,38 @@
   .instruction-item p {
     margin: 0;
   }
+
+/* Shared passages retain the category color and have a double underline. */
+[data-index*=" "] {
+  text-decoration: underline double;
+  text-underline-offset: 3px;
+}
+[data-index].linked {
+  outline: 2px solid currentColor;
+  box-shadow: 0 0 0 3px #495057;
+  border-radius: 2px;
+}
+#explanationPopup {
+  width: min(440px, 92vw);
+  right: min(32px, 4vw);
+  max-height: 48vh;
+  overflow-y: auto;
+  color: #212529;
+}
+#explanationPopup.dark-mode { color: white; }
+#explanationPopup .explanation-title { padding-right: 28px; }
+.explanation-nav:not([hidden]) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .9rem;
+  margin-bottom: 12px;
+}
+.explanation-nav button {
+  background: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 3px 10px;
+}
+.explanation-nav button:hover { background: #80808033; }

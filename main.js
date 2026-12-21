@@ -158,37 +158,8 @@ document.addEventListener("DOMContentLoaded", function () {
       navbar.classList.add("navbar-shadow");
   }
 
-  // Close popup when clicking outside of it
-  document.addEventListener('click', function(event) {
-      const popup = document.getElementById('explanationPopup');
-
-      // Check if the popup exists and is visible
-      if (popup && popup.style.display === 'block') {
-          // Check if the click was inside the popup or on the close button
-          if (popup.contains(event.target) || event.target.classList.contains('close-button')) {
-              return; // Don't close if clicking on popup or close button
-          }
-
-          // Check if click is on a highlighted text element
-          let targetElement = event.target;
-          let isHighlightedText = false;
-
-          // Check if the click is on or inside a highlighted text
-          while (targetElement && !isHighlightedText) {
-              if (targetElement.classList && targetElement.classList.contains('highlight-text-container')) {
-                  isHighlightedText = true;
-              }
-              targetElement = targetElement.parentElement;
-          }
-
-          // If click was on a highlighted text, don't close the popup
-          if (isHighlightedText) {
-              return;
-          }
-
-          // For all other cases, close the popup
-          closeExplanationPopup();
-      }
+  document.addEventListener('click', event => {
+    if (!event.target.closest('#explanationPopup, [data-index]')) closeExplanationPopup();
   });
 
   let request = 0;
@@ -212,7 +183,7 @@ document.addEventListener("DOMContentLoaded", function () {
         row.insertCell().innerHTML = chunk.manualHtml;
         const target = row.insertCell();
         target.innerHTML = chunk.aiHtml;
-        setupCellEventListeners(target, source, chunk.explanations);
+        setupCellEventListeners(target, source, chunk);
       }
       manual.textContent = `${data.counts.manual} occurrences of ${tags[tag]}`;
       ai.textContent = `${data.counts.ai} highlighted of ${data.counts.proposed} proposed`;
@@ -231,217 +202,104 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 });
 
-// ui handler functions
-// Module-level state for tracking highlighted elements
-let currentHighlightedSource = null;
-let popupOpen = false;
+// A fragment can belong to several proposals. Indices are local to a row.
+let clearSelection = null;
 
-
-function setupCellEventListeners(aiCell, sourceCell, explanations) {
-  if (!aiCell || !sourceCell || !explanations) {
-      console.error("Missing required parameters for setupCellEventListeners");
-      return;
+function setupCellEventListeners(target, source, chunk) {
+  const members = new Map();
+  const recovered = new Set(chunk.recovered || []);
+  for (const cell of [source, target]) {
+    for (const part of cell.querySelectorAll('[data-index]')) {
+      const ids = part.dataset.index.split(' ').map(Number);
+      for (const id of ids) {
+        if (!members.has(id)) members.set(id, []);
+        members.get(id).push(part);
+      }
+      const label = ids.length > 1
+        ? `${ids.length} overlapping annotations. Click to browse explanations.`
+        : chunk.explanations[ids[0]] || 'Explanation unavailable';
+      part.title = label;
+      part.tabIndex = 0;
+      part.setAttribute('role', 'button');
+      part.addEventListener('keydown', event => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          part.click();
+        }
+      });
+      part.addEventListener('mouseenter', () => {
+        if (!clearSelection) mark(ids, true);
+      });
+      part.addEventListener('mouseleave', () => {
+        if (!clearSelection) mark(ids, false);
+      });
+      part.addEventListener('click', () => {
+        closeExplanationPopup();
+        mark(ids, false);
+        openExplanation(ids, chunk.explanations, recovered, mark);
+      });
+    }
   }
 
-  // Source cell mouseover event
-  sourceCell.addEventListener("mouseover", function(event) {
-      const container = event.target.closest(".highlight-text-container");
-      if (!container) return;
-
-      const highlightText = container.querySelector(".semi-highlight-text");
-      if (highlightText) {
-          // Allow highlighting on hover even when popup is open, but
-          // don't change the current highlighted source when popup is open
-          highlightText.classList.remove("semi-highlight-text");
-          highlightText.classList.add("highlight-text");
+  function mark(ids, active) {
+    for (const id of ids) {
+      for (const part of members.get(id)) {
+        part.classList.toggle('linked', active);
+        if (source.contains(part)) {
+          part.classList.toggle('semi-highlight-text', !active);
+          part.classList.toggle('highlight-text', active);
+        }
       }
-  });
-
-  // Source cell mouseout event
-  sourceCell.addEventListener("mouseout", function(event) {
-      const container = event.target.closest(".highlight-text-container");
-      if (!container) return;
-
-      const highlightText = container.querySelector(".highlight-text");
-      // Allow un-highlighting on mouseout even when popup is open,
-      // but don't change the current highlighted source
-      if (highlightText && highlightText !== currentHighlightedSource) {
-          highlightText.classList.remove("highlight-text");
-          highlightText.classList.add("semi-highlight-text");
-      }
-  });
-
-  // Source cell click event
-  sourceCell.addEventListener("click", function(event) {
-      const container = event.target.closest(".highlight-text-container");
-      if (!container) return;
-
-      const highlightText = container.querySelector(".highlight-text") ||
-                            container.querySelector(".semi-highlight-text");
-
-      if (!highlightText) return;
-
-      const index = parseInt(highlightText.getAttribute("data-index"));
-      if (isNaN(index) || !explanations[index]) return;
-
-      // If we already have a highlighted source that's different, unhighlight it first
-      if (currentHighlightedSource && currentHighlightedSource !== highlightText) {
-          currentHighlightedSource.classList.remove("highlight-text");
-          currentHighlightedSource.classList.add("semi-highlight-text");
-      }
-
-      // Show explanation popup
-      showExplanationPopup(explanations[index]);
-      popupOpen = true; // Set popup state to open
-
-      // Update current highlighted source
-      currentHighlightedSource = highlightText;
-
-      // Ensure proper highlighting
-      highlightText.classList.remove("semi-highlight-text");
-      highlightText.classList.add("highlight-text");
-  });
-
-  // AI cell click event
-  aiCell.addEventListener("click", function(event) {
-      const container = event.target.closest(".highlight-text-container");
-      if (!container) return;
-
-      const highlightText = container.querySelector(".highlight-text");
-      if (!highlightText) return;
-
-      const index = parseInt(highlightText.getAttribute("data-index"));
-      if (isNaN(index) || !explanations[index]) return;
-
-      // If we already have a highlighted source, unhighlight it first
-      if (currentHighlightedSource) {
-          currentHighlightedSource.classList.remove("highlight-text");
-          currentHighlightedSource.classList.add("semi-highlight-text");
-      }
-
-      // Show explanation popup
-      showExplanationPopup(explanations[index]);
-      popupOpen = true; // Set popup state to open
-
-      // Highlight corresponding source text
-      const sourceHighlight = sourceCell.querySelector(`[data-index="${index}"]`);
-      if (sourceHighlight) {
-          sourceHighlight.classList.remove("semi-highlight-text");
-          sourceHighlight.classList.add("highlight-text");
-          currentHighlightedSource = sourceHighlight;
-      }
-  });
-
-  // AI cell mouseover event
-  aiCell.addEventListener("mouseover", function(event) {
-      // Allow highlighting on hover even when popup is open
-      const container = event.target.closest(".highlight-text-container");
-      if (!container) return;
-
-      const highlightText = container.querySelector(".highlight-text");
-      if (!highlightText) return;
-
-      const index = parseInt(highlightText.getAttribute("data-index"));
-      if (isNaN(index) || !explanations[index]) return;
-
-      // Show tooltip
-      highlightText.setAttribute("title", explanations[index]);
-
-      // Highlight source
-      const sourceHighlight = sourceCell.querySelector(`[data-index="${index}"]`);
-      if (sourceHighlight && sourceHighlight !== currentHighlightedSource) {
-          sourceHighlight.classList.remove("semi-highlight-text");
-          sourceHighlight.classList.add("highlight-text");
-      }
-  });
-
-  // AI cell mouseout event
-  aiCell.addEventListener("mouseout", function(event) {
-      const container = event.target.closest(".highlight-text-container");
-      if (!container) return;
-
-      const highlightText = container.querySelector(".highlight-text");
-      if (!highlightText) return;
-
-      const index = parseInt(highlightText.getAttribute("data-index"));
-      if (isNaN(index)) return;
-
-      // Reset source highlighting
-      const sourceHighlight = sourceCell.querySelector(`[data-index="${index}"]`);
-      if (sourceHighlight && sourceHighlight !== currentHighlightedSource) {
-          sourceHighlight.classList.remove("highlight-text");
-          sourceHighlight.classList.add("semi-highlight-text");
-      }
-  });
+    }
+  }
 }
 
-
-function showExplanationPopup(explanation) {
-  // Create popup element if it doesn't exist
-  let popup = document.getElementById("explanationPopup");
-  if (!popup) {
-      popup = document.createElement("div");
-      popup.id = "explanationPopup";
-
-      const isDarkMode = document.body.classList.contains("bg-dark");
-      if (isDarkMode) {
-          popup.className = "dark-mode";
-      }
-
-      // Add close button
-      const closeButton = document.createElement("button");
-      closeButton.className = "close-button";
-      closeButton.onclick = function() {
-          closeExplanationPopup();
-      };
-      popup.appendChild(closeButton);
-      document.body.appendChild(popup);
-      popupOpen = true;
+function openExplanation(ids, explanations, recovered, mark) {
+  const popup = document.createElement('aside');
+  popup.id = 'explanationPopup';
+  popup.classList.toggle('dark-mode', document.body.classList.contains('bg-dark'));
+  popup.setAttribute('aria-label', 'Annotation explanation');
+  popup.innerHTML = `
+    <button class="close-button" aria-label="Close explanation"></button>
+    <h3 class="explanation-title">Explanation</h3>
+    <div class="explanation-nav">
+      <button class="previous" aria-label="Previous explanation">Previous</button>
+      <span aria-live="polite"></span>
+      <button class="next" aria-label="Next explanation">Next</button>
+    </div>
+    <div class="explanation-content" aria-live="polite"></div>`;
+  const nav = popup.querySelector('.explanation-nav');
+  nav.hidden = ids.length === 1;
+  let position = 0;
+  function select(next) {
+    if (clearSelection) clearSelection();
+    position = (next + ids.length) % ids.length;
+    const id = ids[position];
+    mark([id], true);
+    clearSelection = () => mark([id], false);
+    popup.dataset.index = id;
+    popup.querySelector('h3').textContent = recovered.has(id) ? 'Recovered annotation' : 'Explanation';
+    nav.querySelector('span').textContent = `${position + 1} of ${ids.length}`;
+    popup.querySelector('.explanation-content').textContent = explanations[id] || 'Explanation unavailable';
+    popup.scrollTop = 0;
   }
-
-  // Get the width of the third column
-  const thirdColumn = document.querySelector("#comparisonTableBody tr td:nth-child(3)");
-  if (thirdColumn) {
-      const columnWidth = thirdColumn.offsetWidth;
-      popup.style.width = columnWidth + "px";
-      popup.style.maxWidth = columnWidth + "px";
-  }
-
-  // Clear previous content
-  while (popup.childNodes.length > 1) {
-      popup.removeChild(popup.lastChild);
-  }
-
-  // Create title element
-  const titleElement = document.createElement("h3");
-  titleElement.textContent = "Explanation";
-  titleElement.className = "explanation-title";
-  popup.appendChild(titleElement);
-
-  // Create content div with the explanation
-  const contentDiv = document.createElement("div");
-  contentDiv.textContent = explanation;
-  contentDiv.className = "explanation-content";
-  popup.appendChild(contentDiv);
-
-  // Show popup
-  popup.style.display = "block";
+  popup.querySelector('.close-button').onclick = closeExplanationPopup;
+  popup.querySelector('.previous').onclick = () => select(position - 1);
+  popup.querySelector('.next').onclick = () => select(position + 1);
+  select(0);
+  popup.style.display = 'block';
+  document.body.appendChild(popup);
 }
-
 
 function closeExplanationPopup() {
-  const popup = document.getElementById("explanationPopup");
-  if (popup) {
-      popup.style.display = "none";
-      if (currentHighlightedSource) {
-          currentHighlightedSource.classList.remove("highlight-text");
-          currentHighlightedSource.classList.add("semi-highlight-text");
-          currentHighlightedSource = null;  // Clear the highlighted source
-          popupOpen = false;
-      }
-  }
+  document.getElementById('explanationPopup')?.remove();
+  if (clearSelection) clearSelection();
+  clearSelection = null;
 }
 
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') closeExplanationPopup();
+});
 
 function updateTheme(isDarkMode) {
   const themeIcon = document.getElementById("themeIcon");
@@ -483,16 +341,6 @@ function showLoading() {
 
 function hideLoading() {
   document.getElementById('loadingScreen').classList.remove('active');
-}
-
-
-function getCurrentHighlight() {
-  return currentHighlightedSource;
-}
-
-
-function setCurrentHighlight(element) {
-  currentHighlightedSource = element;
 }
 
 
@@ -550,7 +398,7 @@ function createWelcomePopup() {
     <div class="instruction-container">
       <div class="instruction-item">
         <i class="bi bi-hand-index"></i>
-        <p><strong>Click on highlighted text</strong> in either the Source Text (left column) or the Target Text with AI-generated annotations (right column) to see explanations.</p>
+        <p><strong>Click on highlighted text</strong> in either the Source Text (left column) or the Target Text with AI-generated annotations (right column) to see explanations. Double underlines mark overlapping annotations. Use Previous and Next to read each one.</p>
       </div>
       <div class="instruction-item">
         <i class="bi bi-arrow-left-right"></i>
